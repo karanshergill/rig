@@ -1,0 +1,8 @@
+Check if a URL or hostname is in the project ingestion scope
+
+Usage: jxscout-pro-v2 is-in-scope [OPTIONS] --url <URL>
+
+Options:
+      --project-name <PROJECT_NAME>  Project name (required). The project must exist. Can also be set via JXSCOUT_PROJECT_NAME environment variable.
+      --url <URL>                    URL or hostname to check against ingestion scope
+  -h, --help                         Print help

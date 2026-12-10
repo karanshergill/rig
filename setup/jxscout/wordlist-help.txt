@@ -1,0 +1,31 @@
+Generate a wordlist from extracted words
+
+Usage: jxscout-pro-v2 wordlist [OPTIONS]
+
+Options:
+      --project-name <PROJECT_NAME>
+          Project name (required). The project must exist. Can also be set via JXSCOUT_PROJECT_NAME environment variable.
+      --min-length <MIN_LENGTH>
+          Minimum word length to include [default: 3]
+      --max-length <MAX_LENGTH>
+          Maximum word length to include (0 = no limit) [default: 0]
+  -l, --lowercase
+          Convert all words to lowercase
+  -p, --plurals
+          Generate plural/singular forms for each word
+  -t, --file-type <FILE_TYPES>
+          Filter by file type (js, html, reversed_source). Can be specified multiple times
+  -s, --source <SOURCES>
+          Filter by extraction source (e.g., js_variable_name, html_body_text). Can be specified multiple times
+  -g, --path-glob <PATH_GLOBS>
+          Filter words by file path glob pattern (e.g., "*/api/*", "*.min.js"). Can be specified multiple times
+  -x, --exclude-path-glob <EXCLUDE_PATH_GLOBS>
+          Exclude words matching file path glob pattern. Can be specified multiple times
+      --limit <LIMIT>
+          Maximum number of words to return (0 = no limit) [default: 0]
+  -c, --sort-by-count
+          Sort words by occurrence count (most common first). Default is alphabetical order
+  -a, --sort-alpha
+          Sort words alphabetically (default behavior, use to override --sort-by-count if needed)
+  -h, --help
+          Print help

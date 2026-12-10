@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=rig XFCE
+Comment=Default desktop for rig
+Exec=/home/me/rig/bin/rig-desktop-session
+Type=Application

@@ -1,0 +1,77 @@
+A lightweight web security auditing toolkit
+
+Usage: caido-cli [OPTIONS]
+
+Options:
+  -l, --listen <ADDR:PORT>
+          Listening address
+          
+          Defaults to 127.0.0.1:8080
+
+      --invisible
+          Enable invisible mode for all listeners
+
+      --no-sync
+          Disable sync with sync server
+
+      --proxy-listen <ADDR:PORT>
+          Proxy listening addresses
+          
+          If at least one address is specified and --listen is not, the default address won't be used
+
+      --ui-listen <ADDR:PORT>
+          UI listening addresses
+          
+          If at least one address is specified and --listen is not, the default address won't be used
+
+      --ui-domain <UI_DOMAIN>
+          Allowed domains for UI
+
+      --no-open
+          Do not open the UI a browser tab
+
+      --debug
+          Record and display debug logs
+
+      --reset-cache
+          Reset the instance cache of cloud data
+
+      --reset-credentials
+          Reset the instance credentials (DANGEROUS)
+
+      --data-path <DATA_PATH>
+          Directory to store data
+
+      --no-logging
+          Disable file logging
+
+      --no-renderer-sandbox
+          Disable sandboxing for the renderer
+
+      --import-ca-cert <IMPORT_CA_CERT>
+          Import CA certificate
+
+      --import-ca-cert-pass <IMPORT_CA_CERT_PASS>
+          Import CA certificate password
+
+      --allow-guests
+          Allow login as guest
+
+      --safe
+          Enable safe mode
+
+      --registration-key <ckey_[20 characters]>
+          Registration key
+          
+          This is used to automatically register the instance in a workspace.
+          
+          [env: CAIDO_REGISTRATION_KEY=]
+
+      --config <CONFIG>
+          Load configuration from file
+
+  -h, --help
+          Print help (see a summary with '-h')
+
+  -V, --version
+          Print version

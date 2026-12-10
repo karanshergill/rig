@@ -1,0 +1,24 @@
+[Unit]
+Description=rig default desktop (Selkies and XFCE)
+After=network.target
+
+[Service]
+Type=simple
+User=me
+Group=me
+WorkingDirectory=/home/me/rig
+RuntimeDirectory=rig-desktop
+RuntimeDirectoryMode=0700
+UMask=0077
+Environment=HOME=/home/me
+Environment=USER=me
+Environment=LOGNAME=me
+Environment=XDG_RUNTIME_DIR=/run/rig-desktop
+Environment=PATH=/home/me/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+ExecStart=/usr/local/bin/selkies session --session=rig-xfce --unix-socket=/run/rig-desktop/selkies.sock --mode=websockets --enable-dual-mode=false --enable-https=false --enable-basic-auth=false --encoder=h264enc --use-cpu=true --framerate=30 --enable-metrics-http=false
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

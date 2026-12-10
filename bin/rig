@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+if [ "$(id -un)" != "me" ]; then
+    printf '%s\n' 'Run rig as the user me.' >&2
+    exit 1
+fi
+umask 077
+cd /home/me/rig
+if [ "${1:-}" = "--review-saved-captures" ]; then
+    printf '%s\n' 'Saved-capture reviews require /rig start <engagement> and /rig scope-ready in the current Pi session.' >&2
+    exit 2
+fi
+exec /home/me/.local/bin/pi "$@"

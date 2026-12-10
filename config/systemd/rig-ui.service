@@ -1,0 +1,19 @@
+[Unit]
+Description=rig local dashboard UI (loopback only)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/me/rig
+UMask=0077
+Environment=RIG_ROOT=/home/me/rig
+Environment=RIG_UI_HOST=127.0.0.1
+Environment=RIG_UI_PORT=9091
+Environment=PATH=/home/me/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+ExecStart=/home/me/rig/bin/rig-ui
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+
+[Install]
+WantedBy=default.target

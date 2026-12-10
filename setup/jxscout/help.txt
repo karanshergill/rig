@@ -1,0 +1,99 @@
+JXScout runs in three modes:
+  - Server mode (default): Starts the proxy server and TUI interface
+  - Headless mode (--headless): Starts the proxy server without TUI, logs to stdout
+  - Client mode (-c): Runs adhoc commands without starting the server
+
+Usage: jxscout-pro-v2 [OPTIONS] [COMMAND]
+
+Commands:
+  add-to-path                  Add jxscout to your shell PATH
+  beautify                     Beautify JavaScript and HTML files
+  analyze                      Analyze JavaScript and HTML files
+  discover-chunks              Discover chunks from JavaScript files
+  reverse-sourcemap            Reverse source map to extract source files
+  print-full-project-settings  Print full project settings
+  create-finding               Create a new finding in the project
+  get-finding                  Get an existing finding by kind and dedup key
+  get-findings                 List findings with optional filtering and pagination
+  wordlist                     Generate a wordlist from extracted words
+  extract-words                Extract words from a file
+  get-matches                  Get matches for a match kind
+  mark-matches-seen            Mark matches as seen
+  mark-matches-unseen          Mark matches as unseen
+  mark-matches-uninteresting   Mark matches as uninteresting
+  mark-matches-interesting     Mark matches as interesting (undo uninteresting)
+  list-match-kinds             List all enabled match kinds for the project
+  get-loaded-js-files          Get JS files loaded by an HTML page
+  get-js-file-loader-page      Get the HTML page(s) that load a JS file or reversed source
+  get-loaded-iframes           Get iframes loaded by an HTML page
+  list-subscribers             List event subscribers and their event names
+  retrigger-events             Retrigger events for a subscriber
+  get-related-assets           Get related assets for a file
+  is-in-scope                  Check if a URL or hostname is in the project ingestion scope
+  is-in-http-scope             Check if a URL is in the project HTTP request ingestion scope
+  update-cli                   Update the jxscout CLI binary
+  install-vscode-extension     Install the jxscout VS Code/Cursor extension
+  download-browser-extension   Download the jxscout browser extension for Chrome/Firefox/Edge
+  repeater                     Replay a raw HTTP request from a file and save request/response
+  backup                       Backup a project to a zip file
+  restore                      Restore a project from a backup zip file
+  monitor                      Manage monitors for JS files and HTML pages
+  bookmark                     Manage bookmarks and bookmark groups
+  journal                      Manage the test journal for tracking hypotheses, tests, and observations
+  fuzz                         Fuzz an HTTP request template with wordlists or inline payloads
+  untrack-files                Untrack files from the project, deleting all related data and blocking re-ingestion
+  fs-ingest                    Recursively ingest JS and HTML files from a local folder into a jxscout project
+  help                         Print this message or the help of the given subcommand(s)
+
+Options:
+  -c, --client
+          Run in client mode (adhoc commands). Requires a subcommand.
+
+      --headless
+          Run without TUI, logging to stdout. Requires --project-name.
+
+      --monitoring
+          Enable monitoring mode. Requires --project-name.
+
+      --discover-google-lazy-loaded-chunks
+          Enable discovery of Google lazy-loaded chunks. Disabled by default.
+
+  -h, --help
+          Print help (see a summary with '-h')
+
+  -V, --version
+          Print version
+
+Server/Proxy Options:
+      --project-name <PROJECT_NAME>
+          Project to be loaded on startup. If the project does not exist, it will be created.
+
+      --working-directory <WORKING_DIRECTORY>
+          Used only when the project does not exist. Working directory for the project. If not provided, defaults to ~/jxscout-pro/<project-name>
+
+      --in-scope <IN_SCOPE>
+          Used only when the project does not exist. Comma-separated list of in-scope hostname patterns (e.g. 'example.com,*.test.com')
+
+      --out-of-scope <OUT_OF_SCOPE>
+          Used only when the project does not exist. Comma-separated list of out-of-scope hostname patterns (e.g. 'cdn.example.com,*.internal.com')
+
+      --proxy-host <PROXY_HOST>
+          Host of the proxy to use
+
+      --proxy-port <PROXY_PORT>
+          Port of the proxy to use
+
+      --ca-key-path <CA_KEY_PATH>
+          Path to the CA key file
+
+      --ca-cert-path <CA_CERT_PATH>
+          Path to the CA certificate file
+
+      --upstream-proxy-host <UPSTREAM_PROXY_HOST>
+          Host of the upstream proxy to route all proxy traffic through
+
+      --upstream-proxy-port <UPSTREAM_PROXY_PORT>
+          Port of the upstream proxy to route all proxy traffic through
+
+      --parent-pid <PARENT_PID>
+          PID of a parent process to watch. When set (headless mode), jxscout exits automatically if that process dies. Used by managed integrations like the Caido plugin so jxscout is never left dangling after the host closes.

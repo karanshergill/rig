@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "echo": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["__ECHO__"],
+      "env": { "ECHO_LOG": "__ECHO_LOG__" }
+    }
+  }
+}

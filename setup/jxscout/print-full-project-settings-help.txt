@@ -1,0 +1,7 @@
+Print full project settings
+
+Usage: jxscout-pro-v2 print-full-project-settings [OPTIONS]
+
+Options:
+      --project-name <PROJECT_NAME>  Project name (required). The project must exist. Can also be set via JXSCOUT_PROJECT_NAME environment variable.
+  -h, --help                         Print help

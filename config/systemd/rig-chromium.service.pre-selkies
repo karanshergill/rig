@@ -1,0 +1,17 @@
+[Unit]
+Description=rig investigation browser (enable after JXScout setup)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=me
+Group=me
+WorkingDirectory=/home/me/rig
+UMask=0077
+ExecStart=/usr/bin/chromium --headless=new --remote-debugging-address=127.0.0.1 --remote-debugging-port=9222 --user-data-dir=/home/me/rig/data/chromium --proxy-server=http://127.0.0.1:3334 --proxy-bypass-list=<-loopback> --disable-background-networking --disable-component-update --disable-sync --no-first-run --no-default-browser-check about:blank
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

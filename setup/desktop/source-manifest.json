@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "rig-desktop.service": "873568ac061afdad099787352684341961b3a5d0bb9e8d8753cdfa2bd669e429",
+    "rig-chromium.service": "d905f54ab8573628f7a0205840048fd805e8969616fdcd830e92dec4ef126047",
+    "rig-desktop-session": "7fa569ec9b7e0479f8f50c83cd939f6e58153bfd55fa2a6f4e9fc6c0de85afb5",
+    "rig-browser": "979acca0e94236603bbede6e706cf0e2df5c35a06870d9f9e5650a388ed377a0",
+    "rig-xfce.desktop": "6ae1b8b7a1bae6ae8309bee49471c769a61c25eb5151b5452526b0779560bf89",
+    "rig-browser.desktop": "0e5f641508bc6440e417ec53c4f57b6420738ca2860426912ab749b7e54100cd",
+    "rig-terminal.desktop": "871ac26a49c6b5d296b56c607a07cdae899b20ee29efe550af69deab538d9a45",
+    "desktop-check.py": "6089879872b7159391da8dc5d78af1f62c4fac5af92d977eb4ad827c3bbd2f68",
+    "bootstrap-desktop.py": "8cef75566613e5f22e99b6cecefd58aa7cc858d6e81b82dc6cc9e3618b96d85c"
+  },
+  "previous_chromium_sha256": "89200fd5bc241a628ef3518df19268cc6d4a539b61e3415daeebf3920c442006"
+}

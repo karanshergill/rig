@@ -1,0 +1,24 @@
+[Unit]
+Description=rig JXScout native ingestion
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=me
+Group=me
+WorkingDirectory=/home/me/rig
+UMask=0077
+Environment=HOME=/home/me
+Environment=USER=me
+Environment=LOGNAME=me
+Environment=PATH=/home/me/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=LANG=C.UTF-8
+ExecStartPre=/usr/bin/test -f /home/me/rig/data/jxscout/.jxscout-pro/settings.jsonc
+ExecStart=/home/me/.local/bin/jxscout-pro-v2 --headless --project-name rig --working-directory /home/me/rig/data/jxscout --proxy-host 127.0.0.1 --proxy-port 3334
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

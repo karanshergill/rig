@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "/home/me/.local/bin/chrome-devtools-mcp",
+      "args": [
+        "--browser-url=http://127.0.0.1:9222",
+        "--no-usage-statistics",
+        "--no-performance-crux"
+      ],
+      "enabled": false
+    },
+    "caido": {
+      "type": "stdio",
+      "command": "/home/me/.local/bin/caido-mcp-server",
+      "args": [
+        "serve",
+        "--read-only",
+        "--enforce-scope",
+        "--toolsets",
+        "history"
+      ],
+      "env": {
+        "CAIDO_URL": "http://127.0.0.1:8081"
+      },
+      "enabled": true
+    }
+  }
+}

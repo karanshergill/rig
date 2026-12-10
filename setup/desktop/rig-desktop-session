@@ -1,0 +1,90 @@
+#!/usr/bin/python3
+"""Record Selkies' actual session environment, then run host XFCE as me."""
+import json
+import os
+from pathlib import Path
+import pwd
+import re
+import stat
+import sys
+import tempfile
+
+RUNTIME = Path('/run/rig-desktop')
+HOST_PATH = '/home/me/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'
+SESSION_KEYS = (
+    'DISPLAY', 'XAUTHORITY', 'XDG_RUNTIME_DIR', 'PULSE_SERVER',
+    'DBUS_SESSION_BUS_ADDRESS', 'XDG_SESSION_TYPE', 'XDG_CURRENT_DESKTOP',
+    'XDG_SESSION_DESKTOP', 'DESKTOP_SESSION',
+)
+REMOVE = {
+    'LD_PRELOAD', 'LD_LIBRARY_PATH', 'LD_AUDIT', 'LD_DEBUG', 'LD_DEBUG_OUTPUT',
+    'PYTHONPATH', 'PYTHONHOME', 'PYTHONSTARTUP', 'PYTHONUSERBASE', 'VIRTUAL_ENV',
+    'APPDIR', 'APPIMAGE', 'OWD', '_CE_CONDA', '_CE_M', 'CREDENTIALS_DIRECTORY',
+    'PASSWORD', 'PASSWD', 'VIEWONLY_PASSWORD', 'QT_PLUGIN_PATH',
+    'QT_QPA_PLATFORM_PLUGIN_PATH', 'GI_TYPELIB_PATH', 'GIO_EXTRA_MODULES',
+    'GTK_PATH', 'GCONV_PATH',
+}
+
+
+def private_path(path, uid, directory=False):
+    info = path.lstat()
+    kind_ok = stat.S_ISDIR(info.st_mode) if directory else stat.S_ISREG(info.st_mode)
+    if not kind_ok or info.st_uid != uid or stat.S_IMODE(info.st_mode) & 0o077:
+        raise RuntimeError(f'Expected a private me-owned path: {path}')
+
+
+def main():
+    account = pwd.getpwnam('me')
+    if os.geteuid() != account.pw_uid:
+        raise RuntimeError('Run this desktop session as me')
+    os.umask(0o077)
+    private_path(RUNTIME, account.pw_uid, directory=True)
+    env = {
+        key: value for key, value in os.environ.items()
+        if key not in REMOVE and not key.startswith(
+            ('CONDA_', 'SELKIES_', 'PIXELFLUX_', 'PCMFLUX_')
+        )
+    }
+    env['PATH'] = HOST_PATH
+    env['XDG_CURRENT_DESKTOP'] = 'XFCE'
+    env['XDG_SESSION_TYPE'] = 'x11'
+    if not re.fullmatch(r':[0-9]+(?:\.[0-9]+)?', env.get('DISPLAY', '')):
+        raise RuntimeError('Selkies did not provide a local X11 display')
+    session_dir = Path(env.get('XDG_RUNTIME_DIR', '')).resolve(strict=True)
+    if session_dir == RUNTIME or not session_dir.is_relative_to(RUNTIME):
+        raise RuntimeError('Selkies runtime is outside /run/rig-desktop')
+    private_path(session_dir, account.pw_uid, directory=True)
+    authority = Path(env.get('XAUTHORITY', ''))
+    private_path(authority, account.pw_uid)
+    if not authority.resolve(strict=True).is_relative_to(session_dir):
+        raise RuntimeError('Xauthority is outside the Selkies session runtime')
+    if not env.get('DBUS_SESSION_BUS_ADDRESS', '').startswith('unix:'):
+        raise RuntimeError('The desktop requires its own local D-Bus session')
+    record = {
+        'schema_version': 1,
+        'environment': {key: env[key] for key in SESSION_KEYS if key in env},
+    }
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=RUNTIME,
+                                         prefix='.session-', suffix='.json', delete=False) as out:
+            temporary = Path(out.name)
+            os.fchmod(out.fileno(), 0o600)
+            json.dump(record, out, indent=2, sort_keys=True)
+            out.write('\n')
+            out.flush()
+            os.fsync(out.fileno())
+        os.replace(temporary, RUNTIME / 'session.json')
+        temporary = None
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+    os.execve('/usr/bin/startxfce4', ['/usr/bin/startxfce4'], env)
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except (OSError, RuntimeError, KeyError, ValueError) as error:
+        print(f'rig desktop: {error}', file=sys.stderr)
+        sys.exit(78)

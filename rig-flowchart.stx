@@ -1,0 +1,3368 @@
+{
+  "format": 2,
+  "meta": {
+    "look": "clean",
+    "paper": "none"
+  },
+  "shapes": [
+    {
+      "id": "00370e903d18f6c7",
+      "index": "b0i",
+      "x": 1223.0,
+      "y": 2470.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0.0,
+            -1477.0
+          ],
+          "bind": {
+            "target": "9c7de2447f82c43d",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0.0,
+            -1541.0
+          ],
+          "bind": {
+            "target": "7790fcb1d5ceb1f2",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "007151a47ef5b800",
+      "index": "b0L",
+      "x": 1751.5,
+      "y": 287.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            150.1507651901611,
+            1215.3171119753522
+          ],
+          "bind": {
+            "target": "1143adc91a579f91",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            292.5002308269376,
+            1216.565791498482
+          ],
+          "bind": {
+            "target": "e35bc87778ac721c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "No / unknown"
+      }
+    },
+    {
+      "id": "00c676ebfddf1783",
+      "index": "a8",
+      "x": 820.0,
+      "y": 2261.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 328.0,
+        "h": 83.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "No new model request.\nThe saved case remains available.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "031e69c74073c5c3",
+      "index": "b05",
+      "x": 981.0,
+      "y": 1294.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            174.71619810734268,
+            1213.3398632313324
+          ],
+          "bind": {
+            "target": "61d902a5d69bc9ee",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            245.00004282704495,
+            1213.0743071429708
+          ],
+          "bind": {
+            "target": "e932aa7714e75610",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Yes"
+      }
+    },
+    {
+      "id": "0528a0a10e1785d6",
+      "index": "aH",
+      "x": 123.5,
+      "y": 346.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            312.5,
+            1583.2777777777778
+          ],
+          "bind": {
+            "target": "66427ea3088f4eeb",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            235.35712236110373,
+            1566.1349160802454
+          ],
+          "bind": {
+            "target": "eec2d40fc33481b0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "05500d6e1c529807",
+      "index": "b0d",
+      "x": 463.0,
+      "y": 2290.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            135.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "0c84ed6fe621c9ea",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            199.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "1185143095e56064",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "08ff4d3b9829d535",
+      "index": "b06",
+      "x": 203.5,
+      "y": 1742.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            195.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "97080580e4fb277e",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            297.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "129a6a147c557758",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "0a31d75de9dbf50b",
+      "index": "b0m",
+      "x": 8.0,
+      "y": 1233.0,
+      "type": "text",
+      "props": {
+        "text": "Browser and Caido use MCP. For JXScout, /rig case evidence <engagement> <case-id> opens a private Pi terminal viewer; no feed hook, model call or extra server.",
+        "w": 2230.0,
+        "h": 21.600000381469727,
+        "style": {
+          "color": "#916da3",
+          "size": 18.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "0b48770b5c426740",
+      "index": "b0N",
+      "x": -540.0,
+      "y": 265.0,
+      "type": "text",
+      "props": {
+        "text": "P0 checklist (as of 8 December)",
+        "w": 500.00000000000006,
+        "h": 19.203125,
+        "style": {
+          "color": "@0",
+          "size": 16.0,
+          "align": "left",
+          "valign": "top",
+          "bold": true
+        }
+      }
+    },
+    {
+      "id": "0c84ed6fe621c9ea",
+      "index": "b0U",
+      "x": 328.0,
+      "y": 803.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 270.0,
+        "h": 120.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "JXScout saves and\nanalyzes the file",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "0fd6b209fabc9a3f",
+      "index": "b0X",
+      "x": 1458.0,
+      "y": 803.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 340.0,
+        "h": 120.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Pi notices · proposed only\nWould batch counts and pointers\nafter session scope confirmation.\nNo feed notices while off.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "1143adc91a579f91",
+      "index": "b0G",
+      "x": 1599.0,
+      "y": 1416.0,
+      "type": "geo",
+      "props": {
+        "form": "diamond",
+        "w": 305.0,
+        "h": 171.0,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.0
+        },
+        "label": {
+          "text": "03b · JXScout check\nLive local listener?\nRight collection?",
+          "style": {
+            "color": "#ab7524",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle",
+            "bold": true
+          }
+        }
+      }
+    },
+    {
+      "id": "1185143095e56064",
+      "index": "b0V",
+      "x": 668.0,
+      "y": 803.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 320.0,
+        "h": 120.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Optional RIG feed hook · OFF\nJXScout does not call it.\nOnly enable on the operator’s\nexplicit request.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "129a6a147c557758",
+      "index": "ah",
+      "x": 507.0,
+      "y": 253.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P1 · Save a traceable case\nKeep rationale, ordered activity,\nsource references and review state.\nThe manual case workflow is verified.",
+          "style": {
+            "color": "#407da9",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "1466b4a45ca538e7",
+      "index": "aV",
+      "x": 1295.0,
+      "y": 1557.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 246.0,
+        "h": 91.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Reopen the workspace;\nreuse its saved project\nand scope references.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "17787b39f750fc5f",
+      "index": "b0K",
+      "x": 1751.5,
+      "y": 287.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0.221754991666387,
+            1299.3756717915576
+          ],
+          "bind": {
+            "target": "1143adc91a579f91",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0.33636368893351687,
+            1343.5000202393983
+          ],
+          "bind": {
+            "target": "3ea0c34f2805ce14",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Yes"
+      }
+    },
+    {
+      "id": "17b03fd51307fd75",
+      "index": "b08",
+      "x": 1200.5,
+      "y": 1742.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            195.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "f0adfd1660dd9517",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            299.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "ff1f9def6ceb969f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "17b1f8e216284d7b",
+      "index": "aU",
+      "x": 1295.0,
+      "y": 1387.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 246.0,
+        "h": 91.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Create the workspace;\nbind the Caido project\nand scope preset.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "191a3c5ced40097b",
+      "index": "a7",
+      "x": 402.0,
+      "y": 2303.0,
+      "type": "geo",
+      "props": {
+        "form": "diamond",
+        "w": 306.0,
+        "h": 167.0,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.0
+        },
+        "label": {
+          "text": "10b · With gate R open:\nis this saved case\nenrolled for review?",
+          "style": {
+            "color": "#ab7524",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle",
+            "bold": true
+          }
+        }
+      }
+    },
+    {
+      "id": "1f17cd3ed6ba9b88",
+      "index": "al",
+      "x": 1005.0,
+      "y": 465.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P5 · First XSS comparison | Planned\nEvaluate the first research pilot against\nknown outcomes. No end-to-end\nautonomous assessment is claimed.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "207565c65da70cdd",
+      "index": "as",
+      "x": 1123.5,
+      "y": 301.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            72.58898352961629,
+            1193.5419842683934
+          ],
+          "bind": {
+            "target": "338626add1dcb2e4",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            165.72497364252098,
+            1167.293131367303
+          ],
+          "bind": {
+            "target": "17b1f8e216284d7b",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "No"
+      }
+    },
+    {
+      "id": "21a75e0fe40b5a8a",
+      "index": "aM",
+      "x": 767.0,
+      "y": 638.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            757.0,
+            1868.5
+          ],
+          "bind": {
+            "target": "e932aa7714e75610",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            832.0,
+            1868.5
+          ],
+          "bind": {
+            "target": "4c62ff7b807960b1",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "25c738cd848bedc7",
+      "index": "aF",
+      "x": 434.0,
+      "y": 348.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            449.2611974257297,
+            1545.1994734447117
+          ],
+          "bind": {
+            "target": "38c08bae5c356d31",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            315.83243272749365,
+            1577.4124865578742
+          ],
+          "bind": {
+            "target": "66427ea3088f4eeb",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "No"
+      }
+    },
+    {
+      "id": "27e2b95394c449dd",
+      "index": "az",
+      "x": 180.5,
+      "y": 1013.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            172.5,
+            1207.8311258278145
+          ],
+          "bind": {
+            "target": "e716a5c5379d60bb",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            220.50383299773114,
+            1206.1144324623328
+          ],
+          "bind": {
+            "target": "5a725c54459c5296",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "2ad28da41d856a38",
+      "index": "ay",
+      "x": 180.5,
+      "y": 659.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0.0,
+            1268.0
+          ],
+          "bind": {
+            "target": "eec2d40fc33481b0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0.0,
+            1508.0
+          ],
+          "bind": {
+            "target": "e716a5c5379d60bb",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "2b469b2c0c9c8558",
+      "index": "b0A",
+      "x": 1701.5,
+      "y": 1954.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            -195.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "ebd7fabe8c10a4b0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -299.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "1f17cd3ed6ba9b88",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "31a091ab3193d5f0",
+      "index": "aP",
+      "x": 8.0,
+      "y": 54.0,
+      "type": "text",
+      "props": {
+        "text": "Start at P0 for the build plan (P0–P7). The operating workflow (01–14) is below.\nThe saved-capture review is live. The full research pilot is not.",
+        "w": 895.0,
+        "h": 43.1875,
+        "style": {
+          "color": "@0",
+          "size": 18.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "334235358ab5870e",
+      "index": "aX",
+      "x": 8.0,
+      "y": 1683.0,
+      "type": "text",
+      "props": {
+        "text": "D  /  Confirm scope, then follow a saved exchange",
+        "w": 1260.0,
+        "h": 32.40625,
+        "style": {
+          "color": "#447c9b",
+          "size": 27.0,
+          "align": "left",
+          "valign": "top",
+          "bold": true
+        }
+      }
+    },
+    {
+      "id": "338626add1dcb2e4",
+      "index": "aT",
+      "x": 1020.0,
+      "y": 1447.0,
+      "type": "geo",
+      "props": {
+        "form": "diamond",
+        "w": 207.0,
+        "h": 137.0,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Workspace\nexists?",
+          "style": {
+            "color": "#ab7524",
+            "size": 19.0,
+            "align": "center",
+            "valign": "middle",
+            "bold": true
+          }
+        }
+      }
+    },
+    {
+      "id": "36cf87ec4de7e9be",
+      "index": "b0j",
+      "x": 2013.0,
+      "y": 2290.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0.0,
+            -1367.0
+          ],
+          "bind": {
+            "target": "433ca5e2749aba8c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0.0,
+            -1303.0
+          ],
+          "bind": {
+            "target": "b236ae3b3e25053c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "37cc2527a50cff2f",
+      "index": "ac",
+      "x": 810.0,
+      "y": 2091.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 360.0,
+        "h": 94.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "11a · Optionally reuse a file\n/rig case link · /rig case asset\nLook up both ways; no new capture.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "38c08bae5c356d31",
+      "index": "a3",
+      "x": 849.0,
+      "y": 1800.0,
+      "type": "geo",
+      "props": {
+        "form": "diamond",
+        "w": 240.0,
+        "h": 145.0,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.0
+        },
+        "label": {
+          "text": "07 · Response\nin scope?",
+          "style": {
+            "color": "#ab7524",
+            "size": 20.0,
+            "align": "center",
+            "valign": "middle",
+            "bold": true
+          }
+        }
+      }
+    },
+    {
+      "id": "3ea0c34f2805ce14",
+      "index": "aW",
+      "x": 1605.0,
+      "y": 1637.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 294.0,
+        "h": 114.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "04 · Review scope in Caido\nCheck the authorized hosts to\ninclude or exclude. Edit only here.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "3ef975f90faa6be3",
+      "index": "b0R",
+      "x": 8.0,
+      "y": 673.0,
+      "type": "text",
+      "props": {
+        "text": "B  /  P0, item 2: reading saved evidence and the optional JXScout feed",
+        "w": 1900.0,
+        "h": 33.60000228881836,
+        "style": {
+          "color": "#916da3",
+          "size": 28.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "411505e51e7dd2d6",
+      "index": "b0C",
+      "x": 702.5,
+      "y": 1954.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            -195.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "61252bee82de0c9d",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -297.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "978696442e7403ae",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "416413aaacefee49",
+      "index": "b07",
+      "x": 702.5,
+      "y": 1742.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            195.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "129a6a147c557758",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            296.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "f0adfd1660dd9517",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "433ca5e2749aba8c",
+      "index": "b0Y",
+      "x": 1868.0,
+      "y": 803.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 290.0,
+        "h": 120.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Pi reads saved\nCaido exchanges\nthrough Caido MCP.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "438476e59350807c",
+      "index": "a5",
+      "x": 420.0,
+      "y": 1749.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 360.0,
+        "h": 116.00000000000006,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "JXScout saves the response,\nderives wordlists, and fetches\nits chunks and source maps itself.\nMandatory; Caido scope doesn't apply.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "43daa4e011f9a1ff",
+      "index": "ae",
+      "x": 8.0,
+      "y": 126.0,
+      "type": "text",
+      "props": {
+        "text": "A  /  Build plan: from tools and assignment to the first evaluated pilot",
+        "w": 1870.0,
+        "h": 33.60000228881836,
+        "style": {
+          "color": "#916da3",
+          "size": 28.0,
+          "align": "left",
+          "valign": "top",
+          "bold": true
+        }
+      }
+    },
+    {
+      "id": "44be3e691ce2b559",
+      "index": "a2",
+      "x": 1192.0,
+      "y": 1820.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 322.00000000000006,
+        "h": 105.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "06 · A proxied exchange is saved\nCaido keeps the original\nrequest and response.",
+          "style": {
+            "color": "@0",
+            "size": 19.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "4c62ff7b807960b1",
+      "index": "aA",
+      "x": 1605.0,
+      "y": 2449.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 294.0,
+        "h": 116.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "13 · RIG checks the reply\nSave result.json with evidence\nthat the model received the task.",
+          "style": {
+            "color": "#407da9",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "4eca63fa9bdeead2",
+      "index": "ap",
+      "x": 164.5,
+      "y": 302.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            156.5,
+            1214.0
+          ],
+          "bind": {
+            "target": "8a79fd8730902038",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            212.5,
+            1214.0
+          ],
+          "bind": {
+            "target": "aaeab45f121fc294",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "53637c1b53567d28",
+      "index": "aY",
+      "x": 1605.0,
+      "y": 1818.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 294.0,
+        "h": 109.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "05 · /rig scope-ready\nConfirm the selected scope.\nSuccess enables R (10b);\notherwise reviews stay off.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "5763d29963c57107",
+      "index": "b0D",
+      "x": 558.0,
+      "y": 1000.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            151.0,
+            1211.305493042388
+          ],
+          "bind": {
+            "target": "5a725c54459c5296",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            946.201486051937,
+            1197.1155861756963
+          ],
+          "bind": {
+            "target": "e1b415608db508fc",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Read only"
+      }
+    },
+    {
+      "id": "5a725c54459c5296",
+      "index": "ab",
+      "x": 407.0,
+      "y": 2167.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 302.0,
+        "h": 94.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "10a · View the case later\n/rig case open <case-id>\nThis does not start a model turn.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "61252bee82de0c9d",
+      "index": "am",
+      "x": 507.0,
+      "y": 465.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P6 · Extend evaluation | Planned\nAdd one blocked, incomplete or\nheld-out case at a time; compare\nagainst the baseline.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "616a6d7a32271148",
+      "index": "b0B",
+      "x": 1200.5,
+      "y": 1954.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            -195.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "1f17cd3ed6ba9b88",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -296.5,
+            -1427.0
+          ],
+          "bind": {
+            "target": "61252bee82de0c9d",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "61d902a5d69bc9ee",
+      "index": "ad",
+      "x": 805.0,
+      "y": 2418.0,
+      "type": "geo",
+      "props": {
+        "form": "diamond",
+        "w": 352.0,
+        "h": 181.0,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.0
+        },
+        "label": {
+          "text": "11b · Right project/scope?\nReceipt and method match?\nNo prior attempt?",
+          "style": {
+            "color": "#ab7524",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle",
+            "bold": true
+          }
+        }
+      }
+    },
+    {
+      "id": "64915ecc0dd1f988",
+      "index": "ax",
+      "x": 1752.0,
+      "y": 658.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            -147.0,
+            1214.0
+          ],
+          "bind": {
+            "target": "53637c1b53567d28",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -231.99999999999994,
+            1214.0
+          ],
+          "bind": {
+            "target": "44be3e691ce2b559",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "66427ea3088f4eeb",
+      "index": "a4",
+      "x": 436.0,
+      "y": 1921.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 308.0,
+        "h": 86.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "No JXScout copy.\nThe original exchange may\nstill be in Caido.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "6ba003a2b524814a",
+      "index": "b0E",
+      "x": 8.0,
+      "y": 2353.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 330.0,
+        "h": 119.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "R · From step 05\nCheck existing cases now, then\nevery 2 min in this session.\nSwitching or quitting turns it off.",
+          "style": {
+            "color": "#407da9",
+            "size": 17.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "6d7a226ae08e6ab1",
+      "index": "aw",
+      "x": 1752.0,
+      "y": 302.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0.0,
+            1449.0
+          ],
+          "bind": {
+            "target": "3ea0c34f2805ce14",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0.0,
+            1510.0
+          ],
+          "bind": {
+            "target": "53637c1b53567d28",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "7035964f990f2452",
+      "index": "b0I",
+      "x": 1418.0,
+      "y": 388.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            123.0,
+            1176.7496251874063
+          ],
+          "bind": {
+            "target": "1466b4a45ca538e7",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            228.7424245797008,
+            1144.725682511095
+          ],
+          "bind": {
+            "target": "1143adc91a579f91",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "70ff11bf7a5002a9",
+      "index": "b0e",
+      "x": 828.0,
+      "y": 2290.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            160.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "1185143095e56064",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            224.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "7790fcb1d5ceb1f2",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "721b098191f5d9ec",
+      "index": "b0F",
+      "x": 173.0,
+      "y": 1198.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            165.0,
+            1202.7696335078533
+          ],
+          "bind": {
+            "target": "6ba003a2b524814a",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            239.9792572103724,
+            1197.666333278875
+          ],
+          "bind": {
+            "target": "191a3c5ced40097b",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "7303a32dd2870a98",
+      "index": "ar",
+      "x": 847.0,
+      "y": 361.14160644544336,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            143.98466205354293,
+            1154.1242675157819
+          ],
+          "bind": {
+            "target": "a89207b55d5d76ac",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            167.2755691788341,
+            1154.1654175283709
+          ],
+          "bind": {
+            "target": "338626add1dcb2e4",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "7790fcb1d5ceb1f2",
+      "index": "b0W",
+      "x": 1058.0,
+      "y": 803.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 330.0,
+        "h": 120.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Feed · only if enabled\nFile revisions and match records.\nWordlists stay in JXScout.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "77ab44d42b38dd09",
+      "index": "af",
+      "x": 8.0,
+      "y": 175.0,
+      "type": "text",
+      "props": {
+        "text": "Boston plan §7. These arrows show the order of milestones, not actions automatically triggered by a saved case.",
+        "w": 1850.0,
+        "h": 22.80000114440918,
+        "style": {
+          "color": "@0",
+          "size": 19.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "7eb1822d794a4122",
+      "index": "b0h",
+      "x": 463.0,
+      "y": 2470.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0.0,
+            -1477.0
+          ],
+          "bind": {
+            "target": "e941cbc166ac248a",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0.0,
+            -1541.0
+          ],
+          "bind": {
+            "target": "0c84ed6fe621c9ea",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "829f405c28144963",
+      "index": "b00",
+      "x": 558.0,
+      "y": 1000.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            151.0,
+            1187.4351851851852
+          ],
+          "bind": {
+            "target": "5a725c54459c5296",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            246.0907486464653,
+            1170.7062571825663
+          ],
+          "bind": {
+            "target": "37cc2527a50cff2f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Optional"
+      }
+    },
+    {
+      "id": "8942de957d6a3043",
+      "index": "ao",
+      "x": 1118.0,
+      "y": 2640.0,
+      "type": "text",
+      "props": {
+        "text": "Design boundary · A human decision belongs to the evidence revision reviewed.\nA separate reporting platform is deferred; the model does not publish findings.",
+        "w": 785.0,
+        "h": 40.8125,
+        "style": {
+          "color": "#916da3",
+          "size": 17.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "8a79fd8730902038",
+      "index": "aR",
+      "x": 8.0,
+      "y": 1462.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 313.0,
+        "h": 108.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "01 · Prepare Boston once\nPi, Chromium, Caido, JXScout\nand Beads/Dolt. Sign in to Caido\nwhen prompted.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "8b915b8829dfbc40",
+      "index": "b0f",
+      "x": 1223.0,
+      "y": 2290.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            165.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "7790fcb1d5ceb1f2",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            229.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "0fd6b209fabc9a3f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "8de1743ffa7da6fa",
+      "index": "aK",
+      "x": 434.0,
+      "y": 636.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            233.60109710622822,
+            1728.4522327344448
+          ],
+          "bind": {
+            "target": "191a3c5ced40097b",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            380.11181281179034,
+            1699.7648198690201
+          ],
+          "bind": {
+            "target": "00c676ebfddf1783",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "No"
+      }
+    },
+    {
+      "id": "900b4216d92b4a77",
+      "index": "a0",
+      "x": 8.0,
+      "y": 0.0,
+      "type": "text",
+      "props": {
+        "text": "RIG  /  Build plan and operating workflow",
+        "w": 910.0,
+        "h": 43.203125,
+        "style": {
+          "color": "@0",
+          "size": 36.0,
+          "align": "left",
+          "valign": "top",
+          "bold": true
+        }
+      }
+    },
+    {
+      "id": "960486bf905a28c5",
+      "index": "aO",
+      "x": 119.0,
+      "y": 635.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            1029.0,
+            1642.7140394156158
+          ],
+          "bind": {
+            "target": "00c676ebfddf1783",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            1393.0162228856368,
+            1587.6988458026901
+          ],
+          "bind": {
+            "target": "e1b415608db508fc",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "96cffcde08b5e366",
+      "index": "b0Q",
+      "x": -540.0,
+      "y": 557.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 500.00000000000006,
+        "h": 80.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Not done\nTool-using investigator handoff: not implemented",
+          "style": {
+            "color": "#916da3",
+            "size": 16.0,
+            "align": "left",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "97080580e4fb277e",
+      "index": "ag",
+      "x": 8.0,
+      "y": 253.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P0 · Verify the tools and assignment\nSaved reviewer: assignment check passed.\nCase reading + HTTPS capture: fixtures pass.\nP0 partial: investigator handoff not built.",
+          "style": {
+            "color": "#407da9",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "978696442e7403ae",
+      "index": "an",
+      "x": 8.0,
+      "y": 465.0,
+      "type": "geo",
+      "props": {
+        "form": "pill",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P7 · Choose what follows | Open\nUse the observed gaps and operator\npriorities. No next method is committed.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "9a944adf53f0f98a",
+      "index": "b0M",
+      "x": 2207.5,
+      "y": 291.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            -131.69628647214859,
+            1268.5
+          ],
+          "bind": {
+            "target": "e35bc87778ac721c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -312.2185726177543,
+            1343.2057100734285
+          ],
+          "bind": {
+            "target": "3ea0c34f2805ce14",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Scope is separate"
+      }
+    },
+    {
+      "id": "9c7de2447f82c43d",
+      "index": "b0a",
+      "x": 1058.0,
+      "y": 993.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 330.0,
+        "h": 100.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Backfill · proposed only\nNot run by the feed writer.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "9cd938a14232e2da",
+      "index": "aQ",
+      "x": 8.0,
+      "y": 1340.0,
+      "type": "text",
+      "props": {
+        "text": "C  /  Operating workflow: select the engagement and check its collector",
+        "w": 990.0,
+        "h": 32.40625,
+        "style": {
+          "color": "#447c9b",
+          "size": 27.0,
+          "align": "left",
+          "valign": "top",
+          "bold": true
+        }
+      }
+    },
+    {
+      "id": "9d9ed0e2bfb294d8",
+      "index": "at",
+      "x": 1123.5,
+      "y": 301.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            71.5590261414948,
+            1235.139678350798
+          ],
+          "bind": {
+            "target": "338626add1dcb2e4",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            165.74583342178846,
+            1262.9639643724809
+          ],
+          "bind": {
+            "target": "1466b4a45ca538e7",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Yes"
+      }
+    },
+    {
+      "id": "a4fe35bcf151e426",
+      "index": "b04",
+      "x": 981.0,
+      "y": 1294.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            1.308165081103283,
+            1124.1726644309083
+          ],
+          "bind": {
+            "target": "61d902a5d69bc9ee",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            2.308261691520187,
+            1055.4993638489477
+          ],
+          "bind": {
+            "target": "00c676ebfddf1783",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "No"
+      }
+    },
+    {
+      "id": "a89207b55d5d76ac",
+      "index": "a1",
+      "x": 690.0,
+      "y": 1465.0,
+      "type": "geo",
+      "props": {
+        "form": "pill",
+        "w": 301.0,
+        "h": 100.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "03 · /rig start <name>\nSelect it; reviews stay off.",
+          "style": {
+            "color": "@0",
+            "size": 19.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "aaeab45f121fc294",
+      "index": "aS",
+      "x": 383.0,
+      "y": 1462.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 269.0,
+        "h": 108.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "02 · Run rig on Boston\nOpen interactive Pi.\nNo cases are read or sent.",
+          "style": {
+            "color": "@0",
+            "size": 19.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "b236ae3b3e25053c",
+      "index": "b0b",
+      "x": 1828.0,
+      "y": 993.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 370.0,
+        "h": 100.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "caido-mcp-server v4.8.0:\nstarts on first use,\nstops when idle",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "b2603e5c0fd90238",
+      "index": "aC",
+      "x": 10.0,
+      "y": 2645.0,
+      "type": "text",
+      "props": {
+        "text": "Boston check · rigcase-1nb: Caido saved #5 and #6; only #5 was in scope.\nThe tool-free capture-corpus-audit/1 reviewer answered. No capture was repeated.",
+        "w": 910.0,
+        "h": 40.8125,
+        "style": {
+          "color": "@0",
+          "size": 17.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "b434bb38e46df8a1",
+      "index": "b0c",
+      "x": 133.0,
+      "y": 2290.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            125.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "d01140a582a11bdf",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            189.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "0c84ed6fe621c9ea",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "b4c4f297bbb1c0a4",
+      "index": "b0S",
+      "x": 8.0,
+      "y": 722.0,
+      "type": "text",
+      "props": {
+        "text": "Capture, analysis and automatic discovery continue with the feed off. Neither /rig start nor /rig scope-ready enables the hook.",
+        "w": 1900.0,
+        "h": 22.80000114440918,
+        "style": {
+          "color": "@0",
+          "size": 19.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "be114492e2a96a22",
+      "index": "aN",
+      "x": 767.0,
+      "y": 802.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            976.3037249539703,
+            1647.0
+          ],
+          "bind": {
+            "target": "4c62ff7b807960b1",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            947.0660358303604,
+            1451.9985815543403
+          ],
+          "bind": {
+            "target": "e1b415608db508fc",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "cf10f90e02483d03",
+      "index": "b0k",
+      "x": 8.0,
+      "y": 1153.0,
+      "type": "text",
+      "props": {
+        "text": "An empty feed does not mean JXScout found no matches. Proposed notices would not wake an idle investigator or announce new Caido traffic.",
+        "w": 2230.0,
+        "h": 21.600000381469727,
+        "style": {
+          "color": "@0",
+          "size": 18.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "d01140a582a11bdf",
+      "index": "b0T",
+      "x": 8.0,
+      "y": 803.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 250.0,
+        "h": 120.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Caido\nin-scope response",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "d149f482b4448776",
+      "index": "b01",
+      "x": 990.0,
+      "y": 924.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            180.0,
+            1227.98019815247
+          ],
+          "bind": {
+            "target": "37cc2527a50cff2f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            516.1885996547467,
+            1254.0912161512183
+          ],
+          "bind": {
+            "target": "e1b415608db508fc",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "State unchanged"
+      }
+    },
+    {
+      "id": "d1a1496bf6e3276b",
+      "index": "b0J",
+      "x": 1418.0,
+      "y": 218.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            123.0,
+            1239.448275862069
+          ],
+          "bind": {
+            "target": "17b1f8e216284d7b",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            216.2313751762848,
+            1258.7375258985417
+          ],
+          "bind": {
+            "target": "1143adc91a579f91",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "d5858e82f0a813d9",
+      "index": "aE",
+      "x": 434.0,
+      "y": 226.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            758.0,
+            1646.5
+          ],
+          "bind": {
+            "target": "44be3e691ce2b559",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            661.0,
+            1646.5
+          ],
+          "bind": {
+            "target": "38c08bae5c356d31",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "d87a40557fc85170",
+      "index": "aG",
+      "x": 434.0,
+      "y": 348.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            442.2502708559046,
+            1508.0362946912242
+          ],
+          "bind": {
+            "target": "38c08bae5c356d31",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            351.9076507433707,
+            1491.9998675438774
+          ],
+          "bind": {
+            "target": "438476e59350807c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Yes"
+      }
+    },
+    {
+      "id": "dd59c1c8d4ec44a2",
+      "index": "b0O",
+      "x": -540.0,
+      "y": 300.9999999999998,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 500.00000000000006,
+        "h": 124.0,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Done · tool versions pinned\nCaido #5 via SDK and MCP; private JXScout viewer\npi-mcp-adapter: 33 browser + 6 Caido tools listed\nSaved reviewer: exact question and pinned method\nMissing or changed method: stopped before send",
+          "style": {
+            "color": "#398366",
+            "size": 16.0,
+            "align": "left",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "de38378a1a9e9b18",
+      "index": "b0l",
+      "x": 8.0,
+      "y": 1193.0,
+      "type": "text",
+      "props": {
+        "text": "Boston: for Caido request #5’s saved file, the private viewer matched JXScout (1 word, 0 stored matches) and refused the wrong engagement. Feed writer: isolated tests only.",
+        "w": 2230.0,
+        "h": 21.600000381469727,
+        "style": {
+          "color": "@0",
+          "size": 18.0,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "e1b415608db508fc",
+      "index": "aB",
+      "x": 1510.0,
+      "y": 2139.0,
+      "type": "geo",
+      "props": {
+        "form": "pill",
+        "w": 390.0,
+        "h": 109.0649075446215,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.0
+        },
+        "label": {
+          "text": "14 · Human review is separate\nThe case remains awaiting_review.\nNothing is approved or published.",
+          "style": {
+            "color": "#398366",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        },
+        "grown": [
+          0.0,
+          0.06490754462150505
+        ]
+      }
+    },
+    {
+      "id": "e2c5ae257ab8ea5c",
+      "index": "b0P",
+      "x": -540.0,
+      "y": 441.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 500.00000000000006,
+        "h": 100.0,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Partly done\nSaved-case reading: both answers correct (1 fixture)\nPeak tokens: 1,961 selective vs 27,930 whole record\nBrowser → Caido → JXScout: HTTPS fixture passed",
+          "style": {
+            "color": "#ab7524",
+            "size": 16.0,
+            "align": "left",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "e35bc87778ac721c",
+      "index": "b0H",
+      "x": 2050.0,
+      "y": 1451.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 315.0,
+        "h": 109.0,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.0
+        },
+        "label": {
+          "text": "Capture destination not verified.\nNothing is started or switched.\nSaved evidence stays available.",
+          "style": {
+            "color": "#ab7524",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "e716a5c5379d60bb",
+      "index": "aa",
+      "x": 8.0,
+      "y": 2173.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 345.0,
+        "h": 109.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "09 · Case saved in Beads\nKeep the case ID, request IDs and\noptional receipt hash.\nState: awaiting_review.",
+          "style": {
+            "color": "#407da9",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "e932aa7714e75610",
+      "index": "a9",
+      "x": 1232.0,
+      "y": 2449.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 292.0,
+        "h": 116.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "12 · Pi calls the model\nExact question, pinned method\nand receipt facts. No tools.",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "e941cbc166ac248a",
+      "index": "b0Z",
+      "x": 328.0,
+      "y": 993.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 270.0,
+        "h": 100.0,
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "label": {
+          "text": "JXScout's own downloads\nchunks and source maps,\nnot through Caido",
+          "style": {
+            "color": "@0",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ebd7fabe8c10a4b0",
+      "index": "ak",
+      "x": 1506.0,
+      "y": 465.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P4 · Check an interruption | Planned\nEstablish what finished before resuming.\nA planned Pi reset was tested; recovery\nfrom an interrupted write was not.",
+          "style": {
+            "color": "#916da3",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ed296ce54ef3f0a2",
+      "index": "aq",
+      "x": 517.5,
+      "y": 302.2782738095238,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            134.5,
+            1213.3053175217456
+          ],
+          "bind": {
+            "target": "aaeab45f121fc294",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            166.5269037151618,
+            1213.2061630210794
+          ],
+          "bind": {
+            "target": "a89207b55d5d76ac",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "eec2d40fc33481b0",
+      "index": "a6",
+      "x": 8.0,
+      "y": 1819.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 345.0,
+        "h": 108.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "08 · /rig case save\nAn operator records the question,\nexpected result, steps and observation.",
+          "style": {
+            "color": "#407da9",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "f0adfd1660dd9517",
+      "index": "ai",
+      "x": 1005.0,
+      "y": 253.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P2 · Reopen and recover\nRecover the same case, evidence links\nand unfinished work in a fresh session.\nDemonstrated for a manual case.",
+          "style": {
+            "color": "#407da9",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "f48a7ad2e43083cf",
+      "index": "b03",
+      "x": 555.0,
+      "y": 1172.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            100.34410089053591,
+            1242.7370429780408
+          ],
+          "bind": {
+            "target": "191a3c5ced40097b",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            307.1901800319748,
+            1301.97465249742
+          ],
+          "bind": {
+            "target": "61d902a5d69bc9ee",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Yes"
+      }
+    },
+    {
+      "id": "f53d779b93036a37",
+      "index": "b02",
+      "x": 180.5,
+      "y": 1013.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            128.36635220125788,
+            1268.5
+          ],
+          "bind": {
+            "target": "e716a5c5379d60bb",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            282.92286492969276,
+            1334.1194540021927
+          ],
+          "bind": {
+            "target": "191a3c5ced40097b",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "f6b22597384d0599",
+      "index": "aZ",
+      "x": 405.0,
+      "y": 2029.0,
+      "type": "text",
+      "props": {
+        "text": "E  /  Human readback is separate from scope-confirmed review",
+        "w": 1430.0,
+        "h": 32.40625,
+        "style": {
+          "color": "#447c9b",
+          "size": 27.0,
+          "align": "left",
+          "valign": "top",
+          "bold": true
+        }
+      }
+    },
+    {
+      "id": "f77aa2a905ea886d",
+      "index": "aI",
+      "x": 760.0,
+      "y": 346.5,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            -340.0,
+            1488.8194278903457
+          ],
+          "bind": {
+            "target": "438476e59350807c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -401.07290759178653,
+            1498.4280379047864
+          ],
+          "bind": {
+            "target": "eec2d40fc33481b0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "f8ebc7f9fa56fed9",
+      "index": "b09",
+      "x": 1701.5,
+      "y": 1742.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0.0,
+            -1365.0
+          ],
+          "bind": {
+            "target": "ff1f9def6ceb969f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0.0,
+            -1283.0
+          ],
+          "bind": {
+            "target": "ebd7fabe8c10a4b0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "f9e6869f8d5a4a2a",
+      "index": "b0g",
+      "x": 1628.0,
+      "y": 2290.0,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            170.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "0fd6b209fabc9a3f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            234.0,
+            -1427.0
+          ],
+          "bind": {
+            "target": "433ca5e2749aba8c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2.0
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "ff1f9def6ceb969f",
+      "index": "aj",
+      "x": 1506.0,
+      "y": 253.0,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 391.0,
+        "h": 124.0,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.0
+        },
+        "label": {
+          "text": "P3 · Reuse without testing again\nUse one asset across separate cases\nand recover the links both ways.\nVerified with one saved file.",
+          "style": {
+            "color": "#407da9",
+            "size": 18.0,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    }
+  ],
+  "assets": [],
+  "seq": 0,
+  "clients": {}
+}

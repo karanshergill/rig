@@ -1,0 +1,17 @@
+[Unit]
+Description=rig Caido instance
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=me
+Group=me
+WorkingDirectory=/home/me/rig
+UMask=0077
+ExecStart=/usr/local/bin/caido-cli --no-open --proxy-listen 127.0.0.1:8080 --ui-listen 127.0.0.1:8081 --data-path /home/me/rig/data/caido
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

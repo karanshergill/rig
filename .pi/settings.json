@@ -1,0 +1,15 @@
+{
+  "extensions": [
+    "-builtin:mcp",
+    "/home/me/rig/onboarding/rig-onboarding.ts",
+    "/home/me/rig/onboarding/rig-agent-status.ts"
+  ],
+  "defaultTools": [
+    "+codemode"
+  ],
+  "packages": [
+    "npm:@tintinweb/pi-subagents@0.26.3",
+    "npm:pi-mcp-adapter@7.0.1",
+    "npm:context-mode@2.2.4"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "rig-engagement-onboarding",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Native Caido engagement preparation and scope readback for rig",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:cases": "node --test case-tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@caido/sdk-client": "0.5.3",
+    "graphql": "^16.15.0",
+    "node-pty": "^1.1.0",
+    "parse5": "^8.0.0",
+    "ws": "^8.23.1"
+  }
+}

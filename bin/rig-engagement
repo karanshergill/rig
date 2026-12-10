@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+if [ "$(id -un)" != "me" ]; then
+    printf '%s\n' 'Run rig-engagement as the user me.' >&2
+    exit 1
+fi
+umask 077
+exec /usr/local/bin/node /home/me/rig/onboarding/cli.mjs "$@"

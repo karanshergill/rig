@@ -1,0 +1,8 @@
+List event subscribers and their event names
+
+Usage: jxscout-pro-v2 list-subscribers [OPTIONS]
+
+Options:
+      --project-name <PROJECT_NAME>  Project name (required). The project must exist. Can also be set via JXSCOUT_PROJECT_NAME environment variable.
+      --json                         Output as JSON array
+  -h, --help                         Print help

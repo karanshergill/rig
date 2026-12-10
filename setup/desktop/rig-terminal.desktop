@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=rig Terminal
+Comment=Open a terminal in the rig workspace
+Exec=/usr/bin/xfce4-terminal --working-directory=/home/me/rig
+Path=/home/me/rig
+Icon=utilities-terminal
+Terminal=false
+StartupNotify=true
+Categories=System;TerminalEmulator;

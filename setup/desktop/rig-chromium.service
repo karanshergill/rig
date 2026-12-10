@@ -1,0 +1,18 @@
+[Unit]
+Description=rig investigation browser (start after JXScout setup)
+Requires=rig-desktop.service
+After=rig-desktop.service network.target
+PartOf=rig-desktop.service
+
+[Service]
+Type=simple
+User=me
+Group=me
+WorkingDirectory=/home/me/rig
+UMask=0077
+ExecStart=/home/me/rig/bin/rig-browser
+Restart=no
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

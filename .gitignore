@@ -1,0 +1,32 @@
+# OS & editor
+.DS_Store
+*.swp
+*.tmp
+
+# Secrets, tokens & commercial archives
+jxscout.key
+jxscout_pro_*.tar.gz
+config/caido-sdk-token.json
+config/hydradb-token
+*.pem
+*.p12
+*.key
+
+# Compiled binaries & installed dependencies
+bin/bd
+bin/hydradb-node
+bin/hydradb-indexer
+node_modules/
+onboarding/ui-app/dist/
+.pi/npm/
+
+# Runtime state, engagement data, logs & backups
+data/
+state/
+workspaces/
+evidence/
+logs/
+setup/backups/
+checkpoints/
+tests/
+reference-docs/*.pdf

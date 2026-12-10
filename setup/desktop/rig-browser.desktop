@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=rig Browser
+Comment=Open the rig browser on this desktop after JXScout is available
+Exec=/usr/bin/xfce4-terminal --working-directory=/home/me/rig --title=rig-browser --hold --command=/home/me/rig/bin/rig-browser
+Path=/home/me/rig
+Icon=web-browser
+Terminal=false
+StartupNotify=false
+Categories=Network;WebBrowser;

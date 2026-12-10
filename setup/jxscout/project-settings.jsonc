@@ -1,0 +1,16 @@
+// This file contains project specific settings for the current project.
+// Settings defined here will override the shared project settings.
+//
+// Check out the ~/.jxscout-pro/project_settings_example.jsonc file for an
+// overview of all the available settings. You can also use 
+// `jxscout-pro-v2 -c print-full-project-settings --project-name <project-name>` 
+// to print the full loaded settings for the given project.
+{
+  "$schema": "file:///home/me/.jxscout-pro/project_settings.schema.json",
+  "ingestion": {
+    "scope": {
+      "match_full_url": true,
+      "in_scope": ["http://127.0.0.1:18080/__rig_capture_20261202__/*"]
+    }
+  }
+}

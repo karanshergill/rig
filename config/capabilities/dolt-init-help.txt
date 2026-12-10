@@ -1,0 +1,29 @@
+NAME
+	dolt init - Create an empty Dolt data repository
+
+SYNOPSIS
+	dolt init 
+
+DESCRIPTION
+	This command creates an empty Dolt data repository in the current directory.
+	
+	Running dolt init in an already initialized directory will fail.
+	
+
+OPTIONS
+	--name=<name>
+	  The name used in commits to this repo. If not provided will be taken from user.name in the global config.
+	
+	--email=<email>
+	  The email address used. If not provided will be taken from user.email in the global config.
+	
+	--date=<date>
+	  Specify the date used in the initial commit. If not specified the current system time is used.
+	
+	-b <branch>, --initial-branch=<branch>
+	  The branch name used to initialize this database. If not provided will be taken from init.defaultbranch in the global
+	  config. If unset, the default initialized branch will be named 'main'.
+	
+	--fun
+	  
+	
