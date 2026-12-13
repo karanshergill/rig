@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Bot, CornerDownRight, RefreshCw, TriangleAlert } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { AgentFlowchart, type FlowNode } from "@/components/AgentFlowchart";
+import { AgentRolesPanel } from "@/components/AgentRolesPanel";
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { DockedPanel } from "@/components/DockedPanel";
 import { EmptyState } from "@/components/EmptyState";
 import { OrgChartControls, type OrgChartActions } from "@/components/OrgChartControls";
@@ -153,6 +155,7 @@ function StatusLine({ session, parent, onOpen }: {
 }
 
 export function AgentsPage() {
+  const [view, setView] = useState<"sessions" | "roles">("sessions");
   const [listing, setListing] = useState<Listing | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [detail, setDetail] = useState<Detail | null>(null);
@@ -259,6 +262,7 @@ export function AgentsPage() {
   return (
     <PageShell
       panel={
+        view === "sessions" ? (
         <DockedPanel
           id="agents"
           title="Agents"
@@ -297,8 +301,19 @@ export function AgentsPage() {
             </p>
           ) : null}
         </DockedPanel>
+        ) : undefined
       }
     >
+      <Tabs value={view} onValueChange={(v) => setView(v as "sessions" | "roles")}>
+        <TabsList>
+          <TabsTrigger value="sessions">Sessions</TabsTrigger>
+          <TabsTrigger value="roles">Roles (.pi/agents)</TabsTrigger>
+        </TabsList>
+      </Tabs>
+      {view === "roles" ? (
+        <AgentRolesPanel />
+      ) : (
+        <>
       {listing && listing.liveMainAgents > 1 ? (
         <div className="flex items-start gap-2 rounded-md border border-amber-500/40 bg-amber-500/10 px-3.5 py-2.5 text-sm text-amber-200">
           <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0" />
@@ -334,6 +349,8 @@ export function AgentsPage() {
           />
         </>
       ) : null}
+        </>
+      )}
     </PageShell>
   );
 }

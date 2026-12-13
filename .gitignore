@@ -17,7 +17,7 @@ bin/bd
 bin/hydradb-node
 bin/hydradb-indexer
 node_modules/
-onboarding/ui-app/dist/
+ui/dist/
 .pi/npm/
 
 # Runtime state, engagement data, logs & backups

@@ -13,12 +13,15 @@ import { publicJxscoutState, jxscoutDiagnostic } from './jxscout-selection.mjs';
 import { attachTerminalWebSocket, createTmux, isDashboardOrigin } from './terminal-ws.mjs';
 import { createAgentSessions } from './agent-sessions.mjs';
 import { SESSION_ID } from './agent-status.mjs';
+import { createAgentRoles } from './agent-roles.mjs';
+import { createHydraDbClient } from '../mapper/hydradb-client.mjs';
+import { readScopeBaseline, syncScopeBaseline } from '../mapper/app-map-m0.mjs';
 
 const execFileAsync = promisify(execFile);
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const CLI_PATH = path.join(HERE, 'cli.mjs');
-const UI_DIST_DIR = path.join(HERE, 'ui-app', 'dist');
-const SERVICES = ['rig-caido', 'rig-chromium', 'rig-desktop', 'rig-jxscout'];
+const UI_DIST_DIR = path.resolve(HERE, '..', 'ui', 'dist');
+const SERVICES = ['rig-caido', 'rig-chromium', 'rig-desktop', 'rig-jxscout', 'rig-hydradb'];
 const ASSET_TYPES = new Map([
   ['.js', 'application/javascript; charset=utf-8'],
   ['.css', 'text/css; charset=utf-8'],
@@ -27,7 +30,7 @@ const ASSET_TYPES = new Map([
   ['.woff2', 'font/woff2'],
 ]);
 const SAFE_ASSET = /^[A-Za-z0-9._-]+$/;
-const MAX_BODY = 64 * 1024;
+const MAX_BODY = 256 * 1024;
 
 function isLoopbackOrigin(origin) {
   if (!origin) return true;
@@ -238,7 +241,7 @@ async function readLiveJxscout() {
 
 async function defaultReadServices(root, activeEngagement) {
   const units = await Promise.all(SERVICES.map(async (name) => {
-    if (name === 'rig-jxscout') {
+    if (name === 'rig-jxscout' || name === 'rig-hydradb') {
       try {
         const { stdout } = await execFileAsync('systemctl', ['--user', 'is-active', `${name}.service`], { timeout: 5000 });
         if (stdout.trim() === 'active') return { name, status: 'active', scope: 'user' };
@@ -281,6 +284,13 @@ export function createUiServer(options = {}) {
   const readServices = options.readServices ?? ((active) => defaultReadServices(root, active));
   const tmux = options.tmux ?? createTmux();
   const agents = options.agents ?? createAgentSessions();
+  const roles = options.roles ?? createAgentRoles({ root });
+  const hydra = options.hydra ?? createHydraDbClient({ root });
+  const mapStore = options.mapStore ?? {
+    ready: () => hydra.ready(),
+    readBaseline: (engagement) => readScopeBaseline({ root, engagement, hydra }),
+    syncBaseline: (engagement) => syncScopeBaseline({ root, engagement, hydra }),
+  };
 
   const server = http.createServer(async (req, res) => {
     const url = new URL(req.url ?? '/', 'http://127.0.0.1');
@@ -382,6 +392,7 @@ export function createUiServer(options = {}) {
         }
         if (pathname === '/api/agents') return sendJson(res, 200, { ok: true, ...await agents.list() });
         if (pathname === '/api/agents/live') return sendJson(res, 200, { ok: true, ...await agents.live() });
+        if (pathname === '/api/agents/roles') return sendJson(res, 200, { ok: true, ...await roles.list() });
         if (pathname === '/api/agents/session') {
           const id = url.searchParams.get('id') ?? '';
           if (!SESSION_ID.test(id)) return sendJson(res, 400, { ok: false, message: 'Invalid session id.' });
@@ -389,6 +400,46 @@ export function createUiServer(options = {}) {
           if (!found) return sendJson(res, 404, { ok: false, message: 'No such agent session.' });
           return sendJson(res, 200, { ok: true, ...found });
         }
+      }
+
+      if (req.method === 'PUT' && pathname.startsWith('/api/agents/roles/')) {
+        if (!isLoopbackHost(req.headers.host) || !isLoopbackOrigin(req.headers.origin)) {
+          return sendJson(res, 403, { ok: false, message: 'Cross-origin requests are not allowed.' });
+        }
+        const slug = decodeURIComponent(pathname.slice('/api/agents/roles/'.length));
+        const body = await readJsonBody(req);
+        const role = await roles.save(slug, body.content);
+        return sendJson(res, 200, { ok: true, role });
+      }
+
+      if (req.method === 'GET' && pathname === '/api/map') {
+        if (!isLoopbackHost(req.headers.host)) {
+          return sendJson(res, 403, { ok: false, message: 'Application map is only served to the dashboard.' });
+        }
+        const hydraHealth = await mapStore.ready().catch(() => ({ ok: false, nodeReady: false, indexerReady: false }));
+        let engagement = url.searchParams.get('engagement')?.trim() || null;
+        if (!engagement) {
+          const listResult = await runEngagement(['list']);
+          engagement = listResult.active ?? null;
+        }
+        if (!engagement) {
+          return sendJson(res, 200, { ok: true, engagement: null, hydra: hydraHealth, baseline: null });
+        }
+        if (!hydraHealth.ok) {
+          return sendJson(res, 200, { ok: true, engagement, hydra: hydraHealth, baseline: null, message: 'HydraDB is not ready.' });
+        }
+        const baseline = await mapStore.readBaseline(engagement);
+        return sendJson(res, 200, { ok: true, engagement, hydra: hydraHealth, baseline });
+      }
+
+      if (req.method === 'POST' && pathname === '/api/map/sync-scope') {
+        if (!isLoopbackHost(req.headers.host) || !isLoopbackOrigin(req.headers.origin)) {
+          return sendJson(res, 403, { ok: false, message: 'Cross-origin requests are not allowed.' });
+        }
+        const body = await readJsonBody(req);
+        const engagement = typeof body.engagement === 'string' && body.engagement.trim() ? body.engagement.trim() : undefined;
+        const synced = await mapStore.syncBaseline(engagement);
+        return sendJson(res, synced.ok ? 200 : 400, synced);
       }
 
       if (req.method === 'GET' && pathname === '/api/terminal/sessions') {

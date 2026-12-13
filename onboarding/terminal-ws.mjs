@@ -1,7 +1,7 @@
 // Browser terminal for the RIG dashboard: named tmux shells on this machine.
 // The WebSocket frame protocol, upgrade handling and frame helpers are adapted from
 // Paperclip's server/src/realtime/environment-custom-image-terminal-ws.ts (MIT; see
-// ui-app/PAPERCLIP-LICENSE). Paperclip bridges each browser terminal to SSH; RIG bridges it
+// ui/PAPERCLIP-LICENSE). Paperclip bridges each browser terminal to SSH; RIG bridges it
 // to a tmux client, so a shell keeps running after its tab closes.
 import { createRequire } from 'node:module';
 import { execFile } from 'node:child_process';

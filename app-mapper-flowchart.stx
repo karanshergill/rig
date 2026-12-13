@@ -1,0 +1,1994 @@
+{
+  "format": 2,
+  "meta": {
+    "look": "clean",
+    "paper": "none"
+  },
+  "shapes": [
+    {
+      "id": "e23c5a8cb40f2d67",
+      "index": "a0",
+      "x": 40,
+      "y": 22,
+      "type": "text",
+      "props": {
+        "text": "RIG · Scope-First Application Mapper (M0 built · M1–M5 planned)",
+        "w": 1160,
+        "h": 38,
+        "style": {
+          "color": "@0",
+          "size": 30,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "21f64abd64a35690",
+      "index": "a1",
+      "x": 40,
+      "y": 65,
+      "type": "text",
+      "props": {
+        "text": "Start with native Caido scope; no separate URL list. Host and glob rules show where, not which pages exist.\nKnown entry pages seed the crawl; in-scope links found on observed pages are followed automatically.",
+        "w": 1160,
+        "h": 45,
+        "style": {
+          "color": "@0",
+          "size": 17,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "6267ba71e564071e",
+      "index": "a2",
+      "x": 40,
+      "y": 112,
+      "type": "text",
+      "props": {
+        "text": "M0 · Scope to Baseline Map [BUILT]",
+        "w": 425,
+        "h": 24,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "c1f6994919e79f6a",
+      "index": "a3",
+      "x": 40,
+      "y": 156,
+      "type": "geo",
+      "props": {
+        "form": "pill",
+        "w": 236,
+        "h": 76,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "01 · Native Caido Scope [BUILT]\nActive project + scope IDs",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "7e6478a9ea9698f0",
+      "index": "a4",
+      "x": 435,
+      "y": 139,
+      "type": "geo",
+      "props": {
+        "form": "diamond",
+        "w": 300,
+        "h": 110,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "label": {
+          "text": "02 · Binding valid? [BUILT]\nAllowlist non-empty?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "5f9a0023cd62581b",
+      "index": "a5",
+      "x": 40,
+      "y": 278,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 236,
+        "h": 72,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "label": {
+          "text": "02a · Pause: awaiting_scope [BUILT]\nNo map writes",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "83d9895de1513cec",
+      "index": "a6",
+      "x": 845,
+      "y": 156,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 270,
+        "h": 76,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "03 · Apply Native Scope Rules [BUILT]\nAllowlist + denylist\nDo not expand wildcards",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "27255677ea43d277",
+      "index": "a7",
+      "x": 410,
+      "y": 269,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 350,
+        "h": 90,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "04 · Write ScopeEntry Ledger [BUILT]\nDeclared entries start unobserved\nKeep blocked rules and wildcards",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "746f976d58ee7e69",
+      "index": "a8",
+      "x": 276,
+      "y": 194,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "c1f6994919e79f6a",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            159,
+            0
+          ],
+          "bind": {
+            "target": "7e6478a9ea9698f0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "27e1395c727844d6",
+      "index": "a9",
+      "x": 500.08376521634324,
+      "y": 217.86404724599254,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "7e6478a9ea9698f0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -224.08376521634324,
+            62.974360248152664
+          ],
+          "bind": {
+            "target": "5f9a0023cd62581b",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "No"
+      }
+    },
+    {
+      "id": "a2de6ef4691fe2cd",
+      "index": "b10",
+      "x": 735,
+      "y": 194,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "7e6478a9ea9698f0",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            110,
+            0
+          ],
+          "bind": {
+            "target": "83d9895de1513cec",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Yes"
+      }
+    },
+    {
+      "id": "e9ca5fb70377c531",
+      "index": "b11",
+      "x": 854.9166666666666,
+      "y": 232,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "83d9895de1513cec",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -121.79166666666663,
+            37
+          ],
+          "bind": {
+            "target": "27255677ea43d277",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "46c6f30d0adf0869",
+      "index": "b12",
+      "x": 40,
+      "y": 655,
+      "type": "text",
+      "props": {
+        "text": "M1 · Enrich from Saved HTTP Records",
+        "w": 358,
+        "h": 24,
+        "style": {
+          "color": "@0",
+          "size": 18,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "222831c1d10bab76",
+      "index": "b13",
+      "x": 108,
+      "y": 687,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 340,
+        "h": 74,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "label": {
+          "text": "08a · Index In-Scope HTTP, WS & Schemas\nCaido cursor · .well-known · OpenAPI · GQL",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "392176991c415220",
+      "index": "b14",
+      "x": 108,
+      "y": 786,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 340,
+        "h": 76,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "label": {
+          "text": "09a · Record Observed Pages & Ops\nSurface · Operation · InputSpec\nErrorProfile",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "279620a8d1f65ea3",
+      "index": "b15",
+      "x": 108,
+      "y": 888,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 340,
+        "h": 84,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "label": {
+          "text": "10a · Borders, IdP Hops & Build Stamp\nTrustBoundary (OAuth/3P) · SecurityControls\nEdgeLayer · BuildStamp",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "935a02d9d5cb4db1",
+      "index": "b16",
+      "x": 786,
+      "y": 655,
+      "type": "text",
+      "props": {
+        "text": "M2 · Saved HTML, JXScout & REA",
+        "w": 310,
+        "h": 24,
+        "style": {
+          "color": "@0",
+          "size": 17,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "a086ed51185cc234",
+      "index": "b17",
+      "x": 722,
+      "y": 687,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 340,
+        "h": 74,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "label": {
+          "text": "08b · Index HTML, JXScout & REA\nJXScout JS Optimizer + get-loaded-*\nREA static JS/.wasm (no exec)",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "fd31ffab10be64b6",
+      "index": "b18",
+      "x": 722,
+      "y": 786,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 340,
+        "h": 76,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "label": {
+          "text": "09b · Queue In-Scope Links & Channels\nJXScout get-matches + REA routes\nWS · SSE · postMessage · storage · 3P",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "827e18f31a018ff1",
+      "index": "b19",
+      "x": 722,
+      "y": 888,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 340,
+        "h": 84,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "label": {
+          "text": "10b · Check Bundle SHA-256 Drift\nNew digest -> prior records = prior_build\n(append-only; never deleted)",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "248a7f2f7cffb772",
+      "index": "b20",
+      "x": 463.8157894736842,
+      "y": 655,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "192f34dbba8fe706",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -86.17543859649123,
+            32
+          ],
+          "bind": {
+            "target": "222831c1d10bab76",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "61fc126b23a6c813",
+      "index": "b21",
+      "x": 706.1842105263158,
+      "y": 655,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "192f34dbba8fe706",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            86.17543859649118,
+            32
+          ],
+          "bind": {
+            "target": "a086ed51185cc234",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "53189387a71e8d61",
+      "index": "b22",
+      "x": 278,
+      "y": 761,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "222831c1d10bab76",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            25
+          ],
+          "bind": {
+            "target": "392176991c415220",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "59f9856340d748fc",
+      "index": "b23",
+      "x": 278,
+      "y": 862,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "392176991c415220",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            26
+          ],
+          "bind": {
+            "target": "279620a8d1f65ea3",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "b2290e76bba78e34",
+      "index": "b24",
+      "x": 892,
+      "y": 761,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "a086ed51185cc234",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            25
+          ],
+          "bind": {
+            "target": "fd31ffab10be64b6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "bc54749097185628",
+      "index": "b25",
+      "x": 892,
+      "y": 862,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "fd31ffab10be64b6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            26
+          ],
+          "bind": {
+            "target": "827e18f31a018ff1",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "6fd34dfe89bccda6",
+      "index": "b26",
+      "x": 408,
+      "y": 1018,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 354,
+        "h": 108,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "11 · HydraDB v0.5.0 on Boston [BUILT]\nhydradb-node active (127.0.0.1:8443)\nIndexer disabled on local disk\nEngagement-isolated in rig/default",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "9a03dc077d96505c",
+      "index": "b27",
+      "x": 368.80281690140845,
+      "y": 972,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "279620a8d1f65ea3",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            99.45070422535213,
+            46
+          ],
+          "bind": {
+            "target": "6fd34dfe89bccda6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Cypher upsert"
+      }
+    },
+    {
+      "id": "669fb0618dc6242a",
+      "index": "b28",
+      "x": 801.1971830985915,
+      "y": 972,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "827e18f31a018ff1",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -99.45070422535207,
+            46
+          ],
+          "bind": {
+            "target": "6fd34dfe89bccda6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Cypher upsert"
+      }
+    },
+    {
+      "id": "b284eed237ed675c",
+      "index": "b29",
+      "x": 40,
+      "y": 1037,
+      "type": "text",
+      "props": {
+        "text": "M3 & M4 · Principals, Access Matrix,\nResources, Transitions & Data Flows",
+        "w": 354,
+        "h": 53,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "229e89a9a0bd7f06",
+      "index": "b30",
+      "x": 56,
+      "y": 1151,
+      "type": "geo",
+      "props": {
+        "form": "diamond",
+        "w": 320,
+        "h": 108,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "label": {
+          "text": "12 · Trusted principal or\nrole metadata present?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "9b2ec5502dfd992a",
+      "index": "b31",
+      "x": 56,
+      "y": 1294,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 320,
+        "h": 62,
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "label": {
+          "text": "12a · Record Principal as unknown\nDo not assume anonymous",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "4ff9fc3c9b748e95",
+      "index": "b32",
+      "x": 417,
+      "y": 1160,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 350,
+        "h": 90,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "13 · Update AccessRecord Matrix\n(Principal + tenantId, Operation|Resource)\nallowed | denied | unobserved",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "6dd2cdadaabff775",
+      "index": "b33",
+      "x": 820,
+      "y": 1155,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 354,
+        "h": 100,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "14 · Derive Resources & Flows\nOwner/tenant · Sync & async/OOB Transitions\nDataFlow · Confirmed = 2 citations",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "2cb893082c363ee6",
+      "index": "b34",
+      "x": 435.18045112781954,
+      "y": 1126,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "6fd34dfe89bccda6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -141.80919451470493,
+            51.11279910692622
+          ],
+          "bind": {
+            "target": "229e89a9a0bd7f06",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "27bc32633171159d",
+      "index": "b35",
+      "x": 216,
+      "y": 1259,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "229e89a9a0bd7f06",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            35
+          ],
+          "bind": {
+            "target": "9b2ec5502dfd992a",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "No"
+      }
+    },
+    {
+      "id": "636306d31f002c09",
+      "index": "b36",
+      "x": 376,
+      "y": 1205,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "229e89a9a0bd7f06",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            41,
+            0
+          ],
+          "bind": {
+            "target": "4ff9fc3c9b748e95",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Yes"
+      }
+    },
+    {
+      "id": "a6a9235aa02c29b1",
+      "index": "b37",
+      "x": 313.1333333333333,
+      "y": 1294,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "9b2ec5502dfd992a",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            137.86666666666667,
+            -44
+          ],
+          "bind": {
+            "target": "4ff9fc3c9b748e95",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "11398aad15fec156",
+      "index": "b38",
+      "x": 767,
+      "y": 1205,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "4ff9fc3c9b748e95",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            53,
+            0
+          ],
+          "bind": {
+            "target": "6dd2cdadaabff775",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "8ddf0ea1e82fe8a3",
+      "index": "b39",
+      "x": 842.1127819548872,
+      "y": 1155,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "6dd2cdadaabff775",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -89.83458646616532,
+            -29
+          ],
+          "bind": {
+            "target": "6fd34dfe89bccda6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Edges"
+      }
+    },
+    {
+      "id": "e24f0842f39fa972",
+      "index": "b40",
+      "x": 40,
+      "y": 1366,
+      "type": "text",
+      "props": {
+        "text": "M5 · Coverage Signals & Dashboard Map",
+        "w": 710,
+        "h": 25,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "aac332ff6cd05183",
+      "index": "b41",
+      "x": 820,
+      "y": 1400,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 354,
+        "h": 108,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "label": {
+          "text": "15 · Compute Coverage Signals\nDistinct ops/role · Session growth\nHoldout match rate · Open gaps\nSignals do not prove completeness",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "1c701dcdc33ea47d",
+      "index": "b42",
+      "x": 417,
+      "y": 1400,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 350,
+        "h": 108,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "16 · Dashboard Map (Enriched)\nScope + evidence + unresolved gaps\nBuild drift · Native citations",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "82102eb39d7e5ada",
+      "index": "b43",
+      "x": 56,
+      "y": 1415,
+      "type": "geo",
+      "props": {
+        "form": "pill",
+        "w": 320,
+        "h": 78,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "17 · Operator Review & Triage\n(No auto-probing triggered)",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "108a40d85bdea74f",
+      "index": "b44",
+      "x": 997,
+      "y": 1255,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "6dd2cdadaabff775",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            145
+          ],
+          "bind": {
+            "target": "aac332ff6cd05183",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "5f6f5a6b04564361",
+      "index": "b45",
+      "x": 820,
+      "y": 1454,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "aac332ff6cd05183",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -53,
+            0
+          ],
+          "bind": {
+            "target": "1c701dcdc33ea47d",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "68a7422d62d91924",
+      "index": "b46",
+      "x": 417,
+      "y": 1454,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "1c701dcdc33ea47d",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -41,
+            0
+          ],
+          "bind": {
+            "target": "82102eb39d7e5ada",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "3f6f1b7988acf582",
+      "index": "b47",
+      "x": 1236,
+      "y": 119,
+      "type": "text",
+      "props": {
+        "text": "Canonical Graph Reference",
+        "w": 382,
+        "h": 25,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "257fb6ec21e2f03d",
+      "index": "b48",
+      "x": 1236,
+      "y": 156,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 382,
+        "h": 249,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "12 Canonical Record Types\n1. ScopeEntry   2. BuildStamp\n3. Surface      4. Operation\n5. InputSpec    6. Principal\n7. TrustBoundary / SecurityControls\n8. EdgeLayer    9. Channel\n10. Resource & Transition\n11. AccessRecord\n12. DataFlow & ErrorProfile",
+          "style": {
+            "color": "@0",
+            "size": 17,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "c34d790ba6d5879d",
+      "index": "b49",
+      "x": 1236,
+      "y": 431,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 382,
+        "h": 158,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "label": {
+          "text": "Provenance Statuses\n• observed: saved HTTP or page record\n• referenced: HTML/JS link (unvisited)\n• inferred: pattern-derived (unconfirmed)\n• unobserved: declared/untested gap",
+          "style": {
+            "color": "@0",
+            "size": 17,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "ae365c5b48e0a7c8",
+      "index": "b50",
+      "x": 1236,
+      "y": 615,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 382,
+        "h": 224,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "label": {
+          "text": "Hard Invariants\n• Recheck Caido scope before each visit\n• Denylist and off-scope never visited\n• State-changing submits stay operator-led\n• No raw tokens or cookies in the map\n• Page visits use isolated capture and\n  do not trigger JXScout discovery\n• Existing JXScout follow-ups are not\n  scope-verified by Caido",
+          "style": {
+            "color": "@0",
+            "size": 17,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "676adbd5aa25f1ad",
+      "index": "b51",
+      "x": 845,
+      "y": 276,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 332,
+        "h": 76,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "05 · Dashboard Map · Baseline [BUILT]\nAvailable with zero captures\nDeclared scope only",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "fe2388a768aed7f8",
+      "index": "b52",
+      "x": 760,
+      "y": 314,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "27255677ea43d277",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            85,
+            0
+          ],
+          "bind": {
+            "target": "676adbd5aa25f1ad",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "e02d4cf38a671b9e",
+      "index": "b53",
+      "x": 825,
+      "y": 510,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 365,
+        "h": 94,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "label": {
+          "text": "06 · Crawl In-Scope Pages Automatically\nCache off · Auth roles · SPA UI states\nSnapshot runtime state/workers · Denylist off",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "192f34dbba8fe706",
+      "index": "b54",
+      "x": 410,
+      "y": 565,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 350,
+        "h": 90,
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "label": {
+          "text": "07 · Saved Evidence for Current Scope\nExisting captures + page observations\nNo evidence? Keep the baseline",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "4a0ecdf062b51eb7",
+      "index": "b55",
+      "x": 672.5,
+      "y": 359,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "27255677ea43d277",
+            "anchor": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            152.5,
+            198
+          ],
+          "bind": {
+            "target": "e02d4cf38a671b9e",
+            "anchor": [
+              0,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "If known"
+      }
+    },
+    {
+      "id": "f2d5cb96a1e37408",
+      "index": "b56",
+      "x": 585,
+      "y": 359,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "27255677ea43d277",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            206
+          ],
+          "bind": {
+            "target": "192f34dbba8fe706",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "@0",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "861b8ff6d07fa229",
+      "index": "b57",
+      "x": 825,
+      "y": 579.8934911242604,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "e02d4cf38a671b9e",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -65,
+            8.153846153846132
+          ],
+          "bind": {
+            "target": "192f34dbba8fe706",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Save"
+      }
+    },
+    {
+      "id": "a71c0d5e93b8f462",
+      "index": "b58",
+      "x": 1062,
+      "y": 824,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "fd31ffab10be64b6",
+            "anchor": [
+              1,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            128,
+            -267
+          ],
+          "bind": {
+            "target": "e02d4cf38a671b9e",
+            "anchor": [
+              1,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Queue"
+      }
+    },
+    {
+      "id": "c4a91e7b2d6f8031",
+      "index": "b59",
+      "x": 825,
+      "y": 384,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 365,
+        "h": 90,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "label": {
+          "text": "04a · Subdomain Mapper Handoff\nWildcard list built; specialist planned\nReturns live hosts (denylist checked)",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "d51f8c3a90e2b744",
+      "index": "b60",
+      "x": 750.3260869565217,
+      "y": 359,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "27255677ea43d277",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            91.8478260869565,
+            25
+          ],
+          "bind": {
+            "target": "c4a91e7b2d6f8031",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "If wildcard"
+      }
+    },
+    {
+      "id": "e82a4f1b7c93d605",
+      "index": "b61",
+      "x": 1007.5,
+      "y": 474,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "c4a91e7b2d6f8031",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            36
+          ],
+          "bind": {
+            "target": "e02d4cf38a671b9e",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        },
+        "label": "Live hosts"
+      }
+    }
+  ],
+  "assets": [],
+  "seq": 0,
+  "clients": {}
+}

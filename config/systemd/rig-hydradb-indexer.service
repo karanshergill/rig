@@ -1,0 +1,22 @@
+[Unit]
+Description=RIG HydraDB graph-indexer (bare-metal background GraphBLAS indexer)
+After=rig-hydradb.service
+Wants=rig-hydradb.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/me/rig
+Environment=CLOUD_PROVIDER=local
+Environment=LOCAL_PATH=/home/me/rig/data/hydradb/store
+Environment=GRAPH_SLATE_DB_CACHE_BYTES=134217728
+Environment=GRAPH_NAMESPACE=rig
+Environment=GRAPH_ID=default
+Environment=GRAPH_CELLS=cell-0
+Environment=GRAPH_AUTH_TOKEN_FILE=/home/me/rig/config/hydradb-token
+Environment=GRAPH_INDEXER_ADMIN_ADDR=127.0.0.1:9092
+ExecStart=/home/me/rig/bin/hydradb-indexer
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

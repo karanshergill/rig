@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { runCommand } from '../core.mjs';
 import { createUiServer } from '../ui-server.mjs';
 import { syncJxscoutCollection } from '../jxscout-switch.mjs';
+import { selectedCollectionBinding } from '../case-file.mjs';
 import { createTmux } from '../terminal-ws.mjs';
 import WebSocket from 'ws';
 
@@ -261,7 +262,9 @@ test('syncJxscoutCollection initializes settings, writes env, and restarts user 
   const ws = path.join(fx.root, 'workspaces', 'delta');
   await fs.mkdir(ws, { recursive: true });
   const calls = [];
+  const caido = { instanceUrl: 'http://127.0.0.1:8081', projectId: 'p-delta', scopeId: 's-delta' };
   const res1 = await syncJxscoutCollection(fx.root, 'delta', ws, {
+    caido,
     runSystemctl: async (args) => {
       calls.push(args);
       if (args[0] === '--system') return { ok: true, stdout: 'active' };
@@ -275,8 +278,19 @@ test('syncJxscoutCollection initializes settings, writes env, and restarts user 
   assert.match(envText, /JXSCOUT_PROJECT=delta/);
   const settingsText = await fs.readFile(path.join(ws, 'jxscout', '.jxscout-pro', 'settings.jsonc'), 'utf8');
   assert.match(settingsText, /"in_scope"/);
+  const collectionPath = path.join(ws, 'collection.json');
+  const collection = JSON.parse(await fs.readFile(collectionPath, 'utf8'));
+  assert.equal(collection.engagement, 'delta');
+  assert.equal(collection.caido.projectId, 'p-delta');
+  assert.equal(collection.caido.reviewedScopeId, 's-delta');
+  assert.equal(collection.jxscout.projectName, 'delta');
+  const binding = await selectedCollectionBinding({ engagement: 'delta', workspace: ws, ...caido });
+  assert.equal(binding?.projectName, 'delta');
+  assert.equal(binding?.service, 'rig-jxscout.service');
+  const originalCreatedAt = collection.createdAt;
 
   const res2 = await syncJxscoutCollection(fx.root, 'delta', ws, {
+    caido,
     runSystemctl: async (args) => {
       if (args[0] === '--system') return { ok: false, stdout: 'inactive' };
       return { ok: true, stdout: '' };
@@ -285,6 +299,8 @@ test('syncJxscoutCollection initializes settings, writes env, and restarts user 
   assert.equal(res2.ok, true);
   assert.equal(res2.switched, true);
   assert.equal(res2.reason, 'user_unit_restarted');
+  const after = JSON.parse(await fs.readFile(collectionPath, 'utf8'));
+  assert.equal(after.createdAt, originalCreatedAt);
 });
 
 // A stand-in for the tmux and systemd-run commands, so no real shell is started.

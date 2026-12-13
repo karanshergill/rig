@@ -97,7 +97,7 @@ if (!worker) {
     ? { ok: false, state: 'error', message: 'Use: rig-engagement prepare <name> | read_scope [name] | set_scope [name] (with RIG_SCOPE_JSON) | status [name] | list | switch <name> | clear-active | archive <name> | login.', error: { code: 'USAGE' } }
     : await runCommand(command, argument, { root, scope: scopeInput, createClient: createNativeClient, onProgress: (value) => { context = value; } });
   if ((command === 'prepare' || command === 'switch') && result.ok && result.engagement && result.workspace) {
-    const sync = await syncJxscoutCollection(paths.root, result.engagement, result.workspace).catch(() => ({ ok: false, switched: false, reason: 'sync_error' }));
+    const sync = await syncJxscoutCollection(paths.root, result.engagement, result.workspace, { caido: result.caido }).catch(() => ({ ok: false, switched: false, reason: 'sync_error' }));
     result.jxscoutSync = { switched: Boolean(sync.switched), reason: sync.reason };
   }
   if (command === 'prepare' && result.ok) {

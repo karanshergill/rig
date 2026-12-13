@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   FolderKanban,
   LayoutGrid,
+  Map as MapIcon,
   Pencil,
   Plus,
   RefreshCw,
@@ -33,8 +34,8 @@ import {
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { TerminalPage } from "@/components/TerminalPage";
 import { AgentsPage } from "@/components/AgentsPage";
+import { AppMapPage } from "@/components/AppMapPage";
 import { PageShell } from "@/components/PageShell";
-import { PageObservationCard } from "@/components/PageObservationCard";
 import { DockedPanel } from "@/components/DockedPanel";
 import { EntityRow } from "@/components/EntityRow";
 import { SidebarShell } from "@/components/SidebarShell";
@@ -42,7 +43,7 @@ import { SidebarNavItem } from "@/components/SidebarNavItem";
 import { primarySidebarStyles } from "@/components/primary-sidebar-styles";
 import { useSidebar } from "@/context/SidebarContext";
 
-type View = "engagements" | "agents" | "board" | "health" | "terminal";
+type View = "engagements" | "map" | "agents" | "board" | "health" | "terminal";
 
 interface EngagementItem {
   engagement: string;
@@ -341,6 +342,12 @@ export function App() {
                 onClick={() => setView("engagements")}
               />
               <SidebarNavItem
+                label="App Map"
+                icon={MapIcon}
+                active={view === "map"}
+                onClick={() => setView("map")}
+              />
+              <SidebarNavItem
                 label="Agents"
                 icon={Bot}
                 active={view === "agents"}
@@ -445,6 +452,7 @@ export function App() {
         <div className="app-content-row flex min-h-0 flex-1">
           {view === "terminal" && <TerminalPage />}
           {view === "agents" && <AgentsPage />}
+          {view === "map" && <AppMapPage />}
           {view === "engagements" && (
             <PageShell
               panel={
@@ -799,12 +807,6 @@ export function App() {
                   </p>
                 </CardContent>
               </Card>
-              {active && (
-                <PageObservationCard
-                  key={JSON.stringify([active.engagement, active.caido?.instanceUrl, active.caido?.projectId, active.caido?.scopeId])}
-                  engagement={active.engagement}
-                />
-              )}
             </PageShell>
           )}
           {(view === "board" || view === "health") && (

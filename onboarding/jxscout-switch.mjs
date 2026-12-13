@@ -49,10 +49,44 @@ export async function syncJxscoutCollection(root, engagement, workspace, options
   const settingsFile = path.join(jxDir, '.jxscout-pro', 'settings.jsonc');
 
   await fs.mkdir(path.dirname(settingsFile), { recursive: true, mode: 0o700 });
+  await fs.mkdir(path.join(jxDir, 'static_assets'), { recursive: true, mode: 0o700 });
   try {
     await fs.writeFile(settingsFile, DEFAULT_SETTINGS_JSONC, { mode: 0o600, flag: 'wx' });
   } catch (error) {
     if (error.code !== 'EEXIST') throw error;
+  }
+
+  const caido = options.caido;
+  if (caido && [caido.instanceUrl, caido.projectId, caido.scopeId].every((v) => typeof v === 'string' && v.trim())) {
+    const collectionFile = path.join(workspace, 'collection.json');
+    const manifest = {
+      schemaVersion: 1,
+      engagement,
+      status: 'ingestion_verified',
+      createdAt: new Date().toISOString(),
+      caido: {
+        instanceUrl: caido.instanceUrl,
+        projectId: caido.projectId,
+        reviewedScopeId: caido.scopeId,
+      },
+      jxscout: {
+        projectName: engagement,
+        workingDirectory: jxDir,
+        endpoint: 'http://127.0.0.1:3334',
+        service: 'rig-jxscout.service',
+        runtimeUser: 'me',
+        caidoPluginMode: 'manual',
+        acceptAllForwardedAssets: true,
+        rawHttpSaved: false,
+        chunkDiscovery: true,
+        sourcemapDiscovery: true,
+      },
+    };
+    try {
+      await fs.writeFile(collectionFile, `${JSON.stringify(manifest, null, 2)}\n`, { mode: 0o600, flag: 'wx' });
+    } catch (error) {
+      if (error.code !== 'EEXIST') throw error;
+    }
   }
 
   const envFile = path.join(paths.state, 'jxscout-active.env');

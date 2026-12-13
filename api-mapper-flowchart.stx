@@ -1,0 +1,2571 @@
+{
+  "format": 2,
+  "meta": {
+    "look": "clean",
+    "paper": "none"
+  },
+  "shapes": [
+    {
+      "id": "0bdeab2b4bb0215a",
+      "index": "a0",
+      "x": 28,
+      "y": 16,
+      "type": "text",
+      "props": {
+        "text": "RIG   /   API Mapper",
+        "w": 1300,
+        "h": 46,
+        "style": {
+          "color": "@0",
+          "size": 36,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "0367ec99f2854718",
+      "index": "a1",
+      "x": 28,
+      "y": 70,
+      "type": "text",
+      "props": {
+        "text": "Review supplied material for one engagement. No live requests, testing or changes to Caido scope.",
+        "w": 1360,
+        "h": 28,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "8d9eb3d1262ce5c7",
+      "index": "a2",
+      "x": 1420,
+      "y": 27,
+      "type": "geo",
+      "props": {
+        "form": "pill",
+        "w": 348,
+        "h": 58,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "DESIGN REVIEW   /   NOT BUILT",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "71af982f66b679fb",
+      "index": "a3",
+      "x": 28,
+      "y": 125,
+      "type": "text",
+      "props": {
+        "text": "Source material",
+        "w": 348,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 24,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "dfaa09282cbe7783",
+      "index": "a4",
+      "x": 492,
+      "y": 125,
+      "type": "text",
+      "props": {
+        "text": "API Analyst",
+        "w": 348,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 24,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "9d0018e5fe1c8f40",
+      "index": "a5",
+      "x": 956,
+      "y": 125,
+      "type": "text",
+      "props": {
+        "text": "Review outcome",
+        "w": 348,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 24,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "762e2c8c4f7f50dc",
+      "index": "a6",
+      "x": 1420,
+      "y": 125,
+      "type": "text",
+      "props": {
+        "text": "API catalog",
+        "w": 348,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 24,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "c5d5fa87e0b4d8ac",
+      "index": "a7",
+      "x": 28,
+      "y": 170,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 126,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "01a · Developer documentation\n\nOptional guides, API specifications,\nrelease notes or owner comments.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "365b8894f15ca6f9",
+      "index": "a8",
+      "x": 28,
+      "y": 387,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 126,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "01b · Saved observations\n\nA redacted record of what happened\non one occasion, with a citation.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "a0f0798b939c8c78",
+      "index": "a9",
+      "x": 28,
+      "y": 604,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 126,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "01c · References\n\nA supplied file or report mentions\nan API. Keep the source location.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "74c7cd7f81a066f6",
+      "index": "aA",
+      "x": 492,
+      "y": 185,
+      "type": "text",
+      "props": {
+        "text": "No developer documentation?",
+        "w": 348,
+        "h": 29,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "0494e1c17d156e9b",
+      "index": "aB",
+      "x": 492,
+      "y": 221,
+      "type": "text",
+      "props": {
+        "text": "Use the available records.\nAn observation alone does not\ndefine the API contract.",
+        "w": 348,
+        "h": 75,
+        "style": {
+          "color": "@0",
+          "size": 18,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "deb5c8cf16647842",
+      "index": "aC",
+      "x": 492,
+      "y": 353,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 194,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "02 · Review one claim at a time\n\nMatch the API and operation.\nCompare the same version and\nenvironment. Cite each source,\nrevision and date. Distinguish\ninterpretations from facts.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "0e48afe0bf0d219b",
+      "index": "aD",
+      "x": 492,
+      "y": 616,
+      "type": "text",
+      "props": {
+        "text": "No material at all?",
+        "w": 348,
+        "h": 28,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "3bfab8398e72446f",
+      "index": "aE",
+      "x": 492,
+      "y": 652,
+      "type": "text",
+      "props": {
+        "text": "Show “No evidence supplied”.\nAn empty catalog does not mean\nthe application has no APIs.",
+        "w": 348,
+        "h": 74,
+        "style": {
+          "color": "@0",
+          "size": 18,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "acb1eca9f7182728",
+      "index": "aF",
+      "x": 956,
+      "y": 170,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 110,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "03a · Consistent\nThe documentation and a saved\nobservation agree on this claim.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "f1ba4fedb8d116f6",
+      "index": "aG",
+      "x": 956,
+      "y": 320,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 110,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "03b · Discrepancy\nComparable sources disagree.\nKeep both accounts and citations.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "56a377df7448e73d",
+      "index": "aH",
+      "x": 956,
+      "y": 470,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 110,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "03c · One kind of evidence\nRecord “documented only” or\n“observed only”, even if repeated.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "eb2e4fb27a2fd5b2",
+      "index": "aI",
+      "x": 956,
+      "y": 620,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 110,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "03d · Unresolved\nLabel mentions as “referenced”.\nFlag missing or different versions.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "22fbec3112daf7f3",
+      "index": "aJ",
+      "x": 1420,
+      "y": 185,
+      "type": "text",
+      "props": {
+        "text": "Example   /   Invoice export",
+        "w": 348,
+        "h": 29,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "dd79e5d6f04bfce8",
+      "index": "aK",
+      "x": 1420,
+      "y": 221,
+      "type": "text",
+      "props": {
+        "text": "The current guide lists retired v1.\nThat is a stale reference, not proof\nthat v1 is still in use.",
+        "w": 348,
+        "h": 77,
+        "style": {
+          "color": "@0",
+          "size": 18,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "9b1e9bbf9fde45b6",
+      "index": "aL",
+      "x": 1420,
+      "y": 353,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 194,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "04 · Versioned catalog entry\n\nKeep seven fields separate (G5):\ngeneration, lifecycle, ownership,\ndocumentation, evidence, freshness\nand current availability. Cite each\nclaim and its context.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "1e99bd5cbdf5d647",
+      "index": "aM",
+      "x": 1420,
+      "y": 620,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 110,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "05 · Preserve earlier revisions\nWhen a source changes, keep the\nold entry and repeat step 02.",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "38c9c9430c467403",
+      "index": "aN",
+      "x": 336.71,
+      "y": 296,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "c5d5fa87e0b4d8ac",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            155.29,
+            72.63
+          ],
+          "bind": {
+            "target": "deb5c8cf16647842",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "c88d8ad137c3634e",
+      "index": "aO",
+      "x": 376,
+      "y": 450,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "365b8894f15ca6f9",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            116,
+            0
+          ],
+          "bind": {
+            "target": "deb5c8cf16647842",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "4190ed84e1c25c7f",
+      "index": "aP",
+      "x": 336.71,
+      "y": 604,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "a0f0798b939c8c78",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            155.29,
+            -72.62
+          ],
+          "bind": {
+            "target": "deb5c8cf16647842",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "b486867464ca57bc",
+      "index": "aQ",
+      "x": 840,
+      "y": 365.63,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "deb5c8cf16647842",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            176.58,
+            -85.63
+          ],
+          "bind": {
+            "target": "acb1eca9f7182728",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "c0a7a039287e14cb",
+      "index": "aR",
+      "x": 1243.42,
+      "y": 280,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "acb1eca9f7182728",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            176.58,
+            85.63
+          ],
+          "bind": {
+            "target": "9b1e9bbf9fde45b6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "82a46743fabfc073",
+      "index": "aS",
+      "x": 840,
+      "y": 421.88,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "deb5c8cf16647842",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            116,
+            -18.75
+          ],
+          "bind": {
+            "target": "f1ba4fedb8d116f6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "c59383f2e10c0d73",
+      "index": "aT",
+      "x": 1304,
+      "y": 403.13,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "f1ba4fedb8d116f6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            116,
+            18.75
+          ],
+          "bind": {
+            "target": "9b1e9bbf9fde45b6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "789b513ec528b583",
+      "index": "aU",
+      "x": 840,
+      "y": 478.13,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "deb5c8cf16647842",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            116,
+            18.75
+          ],
+          "bind": {
+            "target": "56a377df7448e73d",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "1d5229354c471e2e",
+      "index": "aV",
+      "x": 1304,
+      "y": 496.88,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "56a377df7448e73d",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            116,
+            -18.75
+          ],
+          "bind": {
+            "target": "9b1e9bbf9fde45b6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "11fd684021410b1a",
+      "index": "aW",
+      "x": 840,
+      "y": 534.38,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "deb5c8cf16647842",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            176.58,
+            85.62
+          ],
+          "bind": {
+            "target": "eb2e4fb27a2fd5b2",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#916da3",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "8600f97a52c4f499",
+      "index": "aX",
+      "x": 1243.42,
+      "y": 620,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "eb2e4fb27a2fd5b2",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            176.58,
+            -85.62
+          ],
+          "bind": {
+            "target": "9b1e9bbf9fde45b6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "2d48284b30bb04ea",
+      "index": "aY",
+      "x": 1594,
+      "y": 547,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "9b1e9bbf9fde45b6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            73
+          ],
+          "bind": {
+            "target": "1e99bd5cbdf5d647",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "114711892f691246",
+      "index": "aZ",
+      "x": 28,
+      "y": 985,
+      "type": "text",
+      "props": {
+        "text": "Open design questions   /   G1–G5",
+        "w": 840,
+        "h": 34,
+        "style": {
+          "color": "@0",
+          "size": 24,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "9882e886c5d03976",
+      "index": "aa",
+      "x": 890,
+      "y": 992,
+      "type": "text",
+      "props": {
+        "text": "Pan right for the proposed data model and G6–G24.",
+        "w": 878,
+        "h": 26,
+        "style": {
+          "color": "@0",
+          "size": 17,
+          "align": "right",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "aba3f592bf95b8ce",
+      "index": "ab",
+      "x": 28,
+      "y": 1032,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 328,
+        "h": 116,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G1 · Shared services\nWhen should two API names\nshare one catalog entry?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "c29653a2c4231ac3",
+      "index": "ac",
+      "x": 381,
+      "y": 1032,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 328,
+        "h": 116,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G2 · Missing versions\nWhat evidence is enough to\nidentify the version of a record?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "1655326fe430b3c6",
+      "index": "ad",
+      "x": 734,
+      "y": 1032,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 328,
+        "h": 116,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G3 · Conflicting sources\nWho can resolve a discrepancy,\nand what counts as a correction?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "5bd86411c9b5eb78",
+      "index": "ae",
+      "x": 1087,
+      "y": 1032,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 328,
+        "h": 116,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G4 · Benchmarks\nHow should a reviewer score an\naccurate “unknown” answer?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "16a3bc0ed84792f1",
+      "index": "af",
+      "x": 1440,
+      "y": 1032,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 328,
+        "h": 116,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G5 · API lifecycle & history\nWhat evidence confirms that a\nroute was officially retired?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "0baf821927d46eca",
+      "index": "ag",
+      "x": 28,
+      "y": 758,
+      "type": "text",
+      "props": {
+        "text": "G5 · API lifecycle and historical records",
+        "w": 1250,
+        "h": 34,
+        "style": {
+          "color": "@0",
+          "size": 24,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "91375b682aef017c",
+      "index": "ah",
+      "x": 1420,
+      "y": 805,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 144,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "05a · Link versions\n\nLink each route to its earlier and\nlater versions. Keep the first and\nlast observation dates for each.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "51ad2bec39a4075f",
+      "index": "ai",
+      "x": 956,
+      "y": 805,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 144,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "05b · Separate age from support\n\nGeneration: current or legacy.\nLifecycle: supported, deprecated\nor retired. Cite dates when known.\nEither field can be unknown.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "74c9dfd8b5120e6a",
+      "index": "aj",
+      "x": 492,
+      "y": 805,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 144,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "05c · Flag leftover records\n\nA stale reference is out of date.\nAn orphaned route has no known\nlink to a current app or service.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "7491adf306b28ce5",
+      "index": "ak",
+      "x": 28,
+      "y": 805,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 348,
+        "h": 144,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "05d · Keep conflicts visible\n\nKeep both citations if they disagree.\nMark only the disputed field unknown.\nSilence does not prove retirement.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "23eba5d47ec091b8",
+      "index": "al",
+      "x": 1594,
+      "y": 730,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "1e99bd5cbdf5d647",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            0,
+            75
+          ],
+          "bind": {
+            "target": "91375b682aef017c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "f518c7294ad60c37",
+      "index": "am",
+      "x": 1420,
+      "y": 877,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "91375b682aef017c",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -116,
+            0
+          ],
+          "bind": {
+            "target": "51ad2bec39a4075f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "e4075c18b496a02f",
+      "index": "an",
+      "x": 956,
+      "y": 877,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "51ad2bec39a4075f",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -116,
+            0
+          ],
+          "bind": {
+            "target": "74c9dfd8b5120e6a",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#407da9",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "bd72491ac73580ef",
+      "index": "ao",
+      "x": 492,
+      "y": 877,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "74c9dfd8b5120e6a",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            -116,
+            0
+          ],
+          "bind": {
+            "target": "7491adf306b28ce5",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "4f4ee60525b6aa34",
+      "index": "ap",
+      "x": 2080,
+      "y": 16,
+      "type": "text",
+      "props": {
+        "text": "RIG   /   API Mapper   ·   Data representation",
+        "w": 1320,
+        "h": 46,
+        "style": {
+          "color": "@0",
+          "size": 36,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "25cb70a921130959",
+      "index": "aq",
+      "x": 2080,
+      "y": 70,
+      "type": "text",
+      "props": {
+        "text": "A versioned graph in HydraDB. Cite source revisions. Keep competing claims side by side until an explicit correction replaces one.",
+        "w": 1350,
+        "h": 28,
+        "style": {
+          "color": "@0",
+          "size": 20,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "580c235d3e6e3d57",
+      "index": "ar",
+      "x": 3472,
+      "y": 27,
+      "type": "geo",
+      "props": {
+        "form": "pill",
+        "w": 348,
+        "h": 58,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "PROPOSAL   /   NOT BUILT",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "e49bcccbea404779",
+      "index": "as",
+      "x": 2080,
+      "y": 122,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 360,
+        "h": 148,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "D1 · Stable identity\n\nGive services, APIs and operations\nstable IDs within an engagement.\nNames and addresses can change.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "9bfc26ddb9ade9c9",
+      "index": "at",
+      "x": 2540,
+      "y": 122,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 360,
+        "h": 148,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "D2 · Versions and context\n\nLink each API version to its contract\nand shared schema revisions. Keep\nenvironments distinct.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "4a196e5768562fd6",
+      "index": "au",
+      "x": 3000,
+      "y": 122,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 360,
+        "h": 148,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "D3 · Cited claims\n\nRecord a subject, property and value.\nCite the source revision and location.\nKeep effective and recorded dates.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "47efb7bab1ad9b30",
+      "index": "av",
+      "x": 3460,
+      "y": 122,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 360,
+        "h": 148,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "D4 · Catalog at a given date\n\nShow the evidence behind each field.\nPreserve disagreements. Revisit only\naffected claims after a correction.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "278415fded33a93b",
+      "index": "aw",
+      "x": 2440,
+      "y": 196,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "e49bcccbea404779",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            100,
+            0
+          ],
+          "bind": {
+            "target": "9bfc26ddb9ade9c9",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "bb4fc12be0ede523",
+      "index": "ax",
+      "x": 2900,
+      "y": 196,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "9bfc26ddb9ade9c9",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            100,
+            0
+          ],
+          "bind": {
+            "target": "4a196e5768562fd6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "34d3e4c836014459",
+      "index": "ay",
+      "x": 3360,
+      "y": 196,
+      "type": "arrow",
+      "props": {
+        "start": {
+          "point": [
+            0,
+            0
+          ],
+          "bind": {
+            "target": "4a196e5768562fd6",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "end": {
+          "point": [
+            100,
+            0
+          ],
+          "bind": {
+            "target": "47efb7bab1ad9b30",
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "stroke": {
+          "color": "#398366",
+          "width": 2
+        },
+        "heads": {
+          "end": "open"
+        }
+      }
+    },
+    {
+      "id": "a6cf17c42ee73f63",
+      "index": "az",
+      "x": 2080,
+      "y": 294,
+      "type": "text",
+      "props": {
+        "text": "G5   /   Example: Orders v1 in production",
+        "w": 940,
+        "h": 34,
+        "style": {
+          "color": "@0",
+          "size": 24,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "f2dc7ac1cefee8e0",
+      "index": "b00",
+      "x": 3030,
+      "y": 300,
+      "type": "text",
+      "props": {
+        "text": "December 2026 review   ·   Example freshness limit: 12 months",
+        "w": 790,
+        "h": 25,
+        "style": {
+          "color": "@0",
+          "size": 17,
+          "align": "right",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "f601a4aad2f27d2c",
+      "index": "b01",
+      "x": 2080,
+      "y": 340,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 228,
+        "h": 86,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "Generation\nLegacy",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "9007f920963b0503",
+      "index": "b02",
+      "x": 2332,
+      "y": 340,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 228,
+        "h": 86,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "Lifecycle\nDeprecated",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "34a7bf06f0476f80",
+      "index": "b03",
+      "x": 2584,
+      "y": 340,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 228,
+        "h": 86,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "Documentation\nDocumented",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "485ce6a343aa815d",
+      "index": "b04",
+      "x": 2836,
+      "y": 340,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 228,
+        "h": 86,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "Evidence\nObserved in 2024",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "94355ad82f902b32",
+      "index": "b05",
+      "x": 3088,
+      "y": 340,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 228,
+        "h": 86,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "Freshness\nStale",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "c66b27262fa7b987",
+      "index": "b06",
+      "x": 3340,
+      "y": 340,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 228,
+        "h": 86,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "Current availability\nUnknown",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "2edce3949e714390",
+      "index": "b07",
+      "x": 3592,
+      "y": 340,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 228,
+        "h": 86,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "Ownership\nOrders team",
+          "style": {
+            "color": "@0",
+            "size": 19,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "70118d9a7f0626b6",
+      "index": "b08",
+      "x": 2080,
+      "y": 456,
+      "type": "text",
+      "props": {
+        "text": "Open design questions   /   G6–G24",
+        "w": 800,
+        "h": 36,
+        "style": {
+          "color": "@0",
+          "size": 26,
+          "align": "left",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "e79fed0237ad373e",
+      "index": "b09",
+      "x": 2900,
+      "y": 463,
+      "type": "text",
+      "props": {
+        "text": "Read down each column. Pan left for the review flow and G1–G5. Next ID: G25.",
+        "w": 920,
+        "h": 26,
+        "style": {
+          "color": "@0",
+          "size": 17,
+          "align": "right",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "533ddf19d01e0476",
+      "index": "b0A",
+      "x": 2080,
+      "y": 507,
+      "type": "text",
+      "props": {
+        "text": "API structure",
+        "w": 408,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 22,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "9014086fa431d9f7",
+      "index": "b0B",
+      "x": 2080,
+      "y": 551,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G6 · API identity\nWhat distinguishes a service, an API,\nan endpoint and a logical operation?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "fda6b287549bcb45",
+      "index": "b0C",
+      "x": 2080,
+      "y": 674,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G7 · Protocol diversity\nWhich concepts apply across REST, SOAP,\nGraphQL, gRPC, JSON-RPC and events?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "08621b6cefa707f1",
+      "index": "b0D",
+      "x": 2080,
+      "y": 797,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G8 · Data contracts\nHow do request and response contracts\ndescribe nested types, constraints and\nrequired or optional fields?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "222c71256533811a",
+      "index": "b0E",
+      "x": 2080,
+      "y": 920,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G9 · Shared data models\nHow can several operations refer to\nthe same revision of a shared type?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "3121757a62d0c10b",
+      "index": "b0F",
+      "x": 2080,
+      "y": 1043,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#407da9",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G10 · Versioning conventions\nHow do we record versions named in\npaths, headers, media types or guides?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "93f88423b0f4d55e",
+      "index": "b0G",
+      "x": 2524,
+      "y": 507,
+      "type": "text",
+      "props": {
+        "text": "Relationships and context",
+        "w": 408,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 22,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "7f109922adbde69e",
+      "index": "b0H",
+      "x": 2524,
+      "y": 551,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G11 · API consumers\nWhich web, mobile, desktop or partner\napps are documented consumers?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "87d54a59de69f071",
+      "index": "b0I",
+      "x": 2524,
+      "y": 674,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G12 · Business capabilities\nWhich documented operations belong\nto billing, orders or notifications?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "2692ee808533baee",
+      "index": "b0J",
+      "x": 2524,
+      "y": 797,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G13 · Asynchronous operations\nHow do we represent documented\ncallbacks, webhooks, events and\nbackground jobs?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "422b5a9641ab57a0",
+      "index": "b0K",
+      "x": 2524,
+      "y": 920,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G14 · Service ownership\nWhich team owns the service? What\nsource supports that attribution?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "7472ecc1f8272af3",
+      "index": "b0L",
+      "x": 2524,
+      "y": 1043,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#916da3",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G15 · Environment separation\nHow do we distinguish production,\nstaging, development and sandbox\nrecords for the same API?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "abbbd2ccd8b75589",
+      "index": "b0M",
+      "x": 2968,
+      "y": 507,
+      "type": "text",
+      "props": {
+        "text": "Evidence quality",
+        "w": 408,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 22,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "0868604983eff790",
+      "index": "b0N",
+      "x": 2968,
+      "y": 551,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G16 · Evidence independence\nDo two guides independently support a\nclaim or repeat the same specification?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "0ca6b131ca367a91",
+      "index": "b0O",
+      "x": 2968,
+      "y": 674,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G17 · Evidence freshness\nWhen is a dated observation too old\nto support a claim about today?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "b0534ee641bb4e83",
+      "index": "b0P",
+      "x": 2968,
+      "y": 797,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G18 · Contract drift\nWhich request or response fields, types\nor constraints changed between\ncontract revisions?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "2c5713862367b9c4",
+      "index": "b0Q",
+      "x": 2968,
+      "y": 920,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G19 · Conflicting interpretations\nHow do we keep competing readings\nwithout overwriting the cited facts?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "9d71f9031c80da5a",
+      "index": "b0R",
+      "x": 2968,
+      "y": 1043,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#398366",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G20 · Evidence correction\nWhich conclusions need review when a\nsource is corrected or withdrawn?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "76503cea5b4213b9",
+      "index": "b0S",
+      "x": 3412,
+      "y": 507,
+      "type": "text",
+      "props": {
+        "text": "Evaluation and lineage",
+        "w": 408,
+        "h": 32,
+        "style": {
+          "color": "@0",
+          "size": 22,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "9ce73cfc5304e5c3",
+      "index": "b0T",
+      "x": 3412,
+      "y": 551,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G21 · Coverage denominator\nWhich inventory defines the total for\nthis version? Without a reliable total,\nreport counts, not a percentage.",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "d3a9b78587e8f6e2",
+      "index": "b0U",
+      "x": 3412,
+      "y": 674,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G22 · Reproducibility\nCan a reviewer repeat the comparison\nwith the same materials, model,\ninstructions and scoring rules?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "4e7a46f5d15e2bdc",
+      "index": "b0V",
+      "x": 3412,
+      "y": 797,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G23 · Confidence calibration\nOn held-out examples, are claims rated\n80% confident correct about 80%\nof the time?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "732729464b9d2b41",
+      "index": "b0W",
+      "x": 3412,
+      "y": 920,
+      "type": "geo",
+      "props": {
+        "form": "rect",
+        "w": 408,
+        "h": 105,
+        "stroke": {
+          "color": "#ab7524",
+          "width": 2.5
+        },
+        "label": {
+          "text": "G24 · Evidence lineage\nCan we trace each conclusion back to\nthe exact revision and passage of\nevery supporting source?",
+          "style": {
+            "color": "@0",
+            "size": 18,
+            "align": "center",
+            "valign": "middle"
+          }
+        }
+      }
+    },
+    {
+      "id": "792e104816658f4b",
+      "index": "b0X",
+      "x": 3412,
+      "y": 1051,
+      "type": "text",
+      "props": {
+        "text": "G21   /   Example with no inventory",
+        "w": 408,
+        "h": 28,
+        "style": {
+          "color": "@0",
+          "size": 19,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    },
+    {
+      "id": "76c66b3de8e1fb7e",
+      "index": "b0Y",
+      "x": 3412,
+      "y": 1087,
+      "type": "text",
+      "props": {
+        "text": "Eight documented operations reviewed.\nTotal number of operations unknown.",
+        "w": 408,
+        "h": 56,
+        "style": {
+          "color": "@0",
+          "size": 18,
+          "align": "center",
+          "valign": "top"
+        }
+      }
+    }
+  ],
+  "assets": [],
+  "seq": 0,
+  "clients": {}
+}
